@@ -5,7 +5,7 @@
 
   /* Barra fija de SeaSon (todas las páginas que cargan este script) */
   var sb = document.createElement('script');
-  sb.src = '/season-bar.js?v=1';
+  sb.src = '/season-bar.js?v=2';
   sb.defer = true;
   document.head.appendChild(sb);
 
