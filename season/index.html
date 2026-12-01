@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SeaSon: Simulador de Vela para iPhone y iPad · Hijo del Mar</title>
+<meta name="description" content="SeaSon, el simulador de vela del Capitán Hijo del Mar: aprende a navegar y el RIPA (COLREG) desde tu iPhone o iPad. Descárgalo gratis en la App Store.">
+<link rel="canonical" href="https://www.hijodelmar.cl/season/">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hijo del Mar">
+<meta property="og:title" content="SeaSon: Simulador de Vela · Hijo del Mar">
+<meta property="og:description" content="Aprende a navegar a vela y el RIPA desde tu iPhone o iPad. Gratis en la App Store.">
+<meta property="og:url" content="https://www.hijodelmar.cl/season/">
+<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/cb/9f/72cb9ff4-647f-0a46-61a7-36e81250eaaa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"SeaSon: Simulador de Vela","applicationCategory":"EducationalApplication","operatingSystem":"iOS 15.0+","url":"https://www.hijodelmar.cl/season/","downloadUrl":"https://apps.apple.com/app/season-simulador-de-vela/id6838868844","inLanguage":["es","en","pt","fr","de","ja","zh","ru","tl"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Rodrigo Troncoso","url":"https://www.hijodelmar.cl/sobre-mi.html"},"publisher":{"@type":"Organization","name":"Hijo del Mar","url":"https://www.hijodelmar.cl/"}}
+</script>
+<style>
+:root{--bg:#faf7f0;--tx:#33475a;--hd:#142c42;--gold:#856527;--gold2:#c4a264;--card:#fff;--ln:rgba(196,162,100,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--bg)}
+a{color:var(--gold)}
+header{border-bottom:1px solid var(--ln);padding:16px 20px;background:rgba(250,247,240,.96)}
+.w{max-width:880px;margin:0 auto}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header a{text-decoration:none;font-weight:600;color:var(--hd)}
+.lang button{font:inherit;font-size:14px;border:1px solid var(--ln);background:#fff;color:var(--hd);padding:5px 12px;border-radius:20px;cursor:pointer;margin-left:6px}
+.lang button.on{background:var(--hd);color:#fff;border-color:var(--hd)}
+.hero{text-align:center;padding:48px 20px 28px}
+.icon{width:132px;height:132px;border-radius:29px;box-shadow:0 8px 28px rgba(20,44,66,.25);display:block;margin:0 auto 20px;background:#0f2747}
+h1{color:var(--hd);font-size:2.2rem;line-height:1.2}
+.sub{margin-top:8px;font-size:1.1rem}
+.badge{display:inline-flex;align-items:center;gap:12px;margin-top:26px;background:#000;color:#fff;text-decoration:none;padding:10px 24px;border-radius:12px;border:1px solid #444;transition:transform .15s}
+.badge:hover{transform:translateY(-2px)}
+.badge svg{width:30px;height:30px;fill:#fff}
+.badge small{font-size:.72rem;opacity:.85;line-height:1.1}
+.badge b{display:block;font-size:1.25rem;line-height:1.15}
+.soon{margin-top:14px;font-size:.92rem;opacity:.8}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:10px 20px 22px;scroll-snap-type:x mandatory}
+.shots img{height:420px;width:auto;border-radius:18px;box-shadow:0 6px 20px rgba(20,44,66,.2);scroll-snap-align:center;flex-shrink:0;background:#e8e2d3}
+main{padding:10px 20px 40px}
+h2{color:var(--hd);font-size:1.4rem;margin:34px 0 10px}
+ul{padding-left:1.2rem}li{margin:6px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:18px 20px}
+.box h3{color:var(--hd);font-size:1.05rem;margin-bottom:6px}
+.note{margin-top:28px;font-size:.92rem;opacity:.85}
+footer{border-top:1px solid var(--ln);padding:24px 20px;text-align:center;font-size:.9rem}
+footer a{margin:0 8px}
+[data-l]{display:none}
+html[data-lang="es"] [data-l="es"],html[data-lang="en"] [data-l="en"]{display:block}
+html[data-lang="es"] span[data-l="es"],html[data-lang="en"] span[data-l="en"]{display:inline}
+@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.8rem}.shots img{height:360px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a href="https://www.hijodelmar.cl/"><span data-l="es">← Hijo del Mar</span><span data-l="en">← Hijo del Mar</span></a>
+  <div class="lang"><button id="bes" type="button">Español</button><button id="ben" type="button">English</button></div>
+</div></header>
+
+<section class="hero">
+  <img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/cb/9f/72cb9ff4-647f-0a46-61a7-36e81250eaaa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="SeaSon, icono de la app / app icon" width="132" height="132">
+  <h1>SeaSon</h1>
+  <p class="sub" data-l="es">Simulador de vela · Aprende a navegar y el RIPA</p>
+  <p class="sub" data-l="en">Sailing simulator · Learn to sail and the COLREGs</p>
+  <a class="badge" href="https://apps.apple.com/app/season-simulador-de-vela/id6838868844" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.52c-.02-2.23 1.82-3.3 1.9-3.35-1.04-1.52-2.66-1.73-3.23-1.75-1.37-.14-2.69.82-3.39.82-.7 0-1.78-.8-2.93-.78-1.5.02-2.89.88-3.66 2.22-1.57 2.72-.4 6.74 1.12 8.95.75 1.08 1.63 2.29 2.79 2.24 1.12-.05 1.55-.72 2.9-.72 1.35 0 1.74.72 2.92.7 1.21-.02 1.97-1.09 2.7-2.18.86-1.25 1.21-2.47 1.23-2.53-.03-.01-2.36-.9-2.38-3.6zM14.2 5.9c.62-.75 1.03-1.79.92-2.83-.89.04-1.97.59-2.6 1.34-.57.66-1.07 1.72-.94 2.73.99.08 2-.5 2.62-1.24z"/></svg>
+    <span><small data-l="es">Descárgala en la</small><small data-l="en">Download on the</small><b>App Store</b></span>
+  </a>
+  <p class="soon" data-l="es">iPhone y iPad · Versión para Android próximamente</p>
+  <p class="soon" data-l="en">iPhone and iPad · Android version coming soon</p>
+</section>
+
+<div class="shots" aria-label="Capturas / Screenshots">
+  <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/ca/fd/e6cafd7f-5a41-be8b-002d-61c8374f1d96/01_libre.jpg/392x696bb.jpg" alt="SeaSon: navegación libre / free sailing">
+  <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/3e/21/a53e2104-b40c-31b5-e19e-fa5901c071eb/02_regata.jpg/392x696bb.jpg" alt="SeaSon: regata / race">
+  <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/01/85/0f018564-f675-48ed-6d67-2f78b35768fd/03_reglas.jpg/392x696bb.jpg" alt="SeaSon: reglas RIPA / COLREG rules">
+  <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/7e/65/ec7e65d6-46ff-91d4-0613-359caf01a6c7/04_estudio.jpg/392x696bb.jpg" alt="SeaSon: estudio / study">
+  <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/70/11/5d701105-95d4-56d7-7dd8-43a030fffc80/05_fondeo.jpg/392x696bb.jpg" alt="SeaSon: fondeo / anchoring">
+  <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/45/bf/4e45bf7c-d003-c3ff-d473-0675f4b37c1e/06_baro.jpg/392x696bb.jpg" alt="SeaSon: barómetro / barometer">
+</div>
+
+<main class="w">
+<div data-l="es">
+  <p>SeaSon es un simulador de vela hecho por un capitán de la marina mercante chilena para aprender a navegar antes de subir a bordo.</p>
+  <h2>Navega de verdad</h2>
+  <ul>
+    <li>Velero crucero de 45 pies con física realista: ceñida, través, largo y popa, viradas y trasluchadas.</li>
+    <li>Trima la mayor y la génova, o usa el trimado automático. Rizo cuando el viento refresca.</li>
+    <li>Viento con rachas, olas, lluvia, nubes y temporales que se anuncian en el barómetro.</li>
+    <li>Corrientes de marea y motor con palanca avante y atrás.</li>
+    <li>Islas, arrecifes y rocas sumergidas. Fondea con cadena y cabo: si el ancla garrea, lo sientes.</li>
+  </ul>
+  <h2>Aprende el RIPA (COLREG)</h2>
+  <ul>
+    <li>Encuentros guiados con mercantes, pesqueros y veleros: quién cede el paso, cuándo y cómo maniobrar.</li>
+    <li>De día y de noche, con luces de navegación y radar.</li>
+    <li>Examen RIPA cronometrado.</li>
+  </ul>
+  <h2>Estudia</h2>
+  <p>Luces y marcas, balizamiento IALA A y B, señales fónicas, banderas, Morse, SMCP, fondeo, meteorología, telecomunicaciones y nomenclatura. Disponible en 9 idiomas.</p>
+  <div class="grid">
+    <div class="box"><h3>Gratis</h3><p>Navegación libre, puntos de vela, módulo de luces y marcas y 3 encuentros RIPA al día.</p></div>
+    <div class="box"><h3>SeaSon Pro</h3><p>Suscripción anual: todos los ejercicios y regatas, RIPA sin límite, examen RIPA y todos los módulos de estudio, con actualizaciones.</p></div>
+  </div>
+  <p class="note">SeaSon es una herramienta de aprendizaje: no la uses para navegar en el mar. Más guías para navegantes en <a href="../guias.html">hijodelmar.cl/guias</a>.</p>
+</div>
+
+<div data-l="en">
+  <p>SeaSon is a sailing simulator made by a Chilean merchant navy captain to help you learn to sail before you step aboard.</p>
+  <h2>Sail for real</h2>
+  <ul>
+    <li>45-foot cruising yacht with realistic physics: close-hauled, beam reach, broad reach and running, tacks and gybes.</li>
+    <li>Trim the main and genoa yourself, or use auto trim. Reef when the wind picks up.</li>
+    <li>Gusty wind, waves, rain, clouds and storms you can see coming on the barometer.</li>
+    <li>Tidal currents and an engine with ahead and astern throttle.</li>
+    <li>Islands, reefs and submerged rocks. Anchor with chain and rope: if the anchor drags, you'll feel it.</li>
+  </ul>
+  <h2>Learn the COLREGs</h2>
+  <ul>
+    <li>Guided encounters with ships, fishing vessels and yachts: who gives way, when and how to manoeuvre.</li>
+    <li>By day and by night, with navigation lights and radar.</li>
+    <li>Timed COLREG exam.</li>
+  </ul>
+  <h2>Study</h2>
+  <p>Lights and shapes, IALA buoyage A and B, sound signals, flags, Morse, SMCP, anchoring, weather, radio and nomenclature. Available in 9 languages.</p>
+  <div class="grid">
+    <div class="box"><h3>Free</h3><p>Free sailing, points of sail, the lights and shapes module and 3 COLREG encounters a day.</p></div>
+    <div class="box"><h3>SeaSon Pro</h3><p>Yearly subscription: every exercise and race, unlimited COLREG encounters, the COLREG exam and every study module, with updates included.</p></div>
+  </div>
+  <p class="note">SeaSon is a learning tool: do not use it to navigate at sea. More guides for sailors at <a href="../en/guias.html">hijodelmar.cl/en/guias</a>.</p>
+</div>
+</main>
+
+<footer>
+  <a href="privacidad.html"><span data-l="es">Privacidad</span><span data-l="en">Privacy</span></a>·
+  <a href="soporte.html"><span data-l="es">Soporte</span><span data-l="en">Support</span></a>·
+  <a href="../contacto.html"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+  <p style="margin-top:10px">SeaSon · Rodrigo Troncoso · Hijo del Mar · Chile</p>
+</footer>
+
+<script>
+(function(){
+  var h=document.documentElement,q=new URLSearchParams(location.search).get('lang');
+  var l=q||(location.hash==='#en'?'en':null)||(location.hash==='#es'?'es':null)||((navigator.language||'es').slice(0,2)==='es'?'es':'en');
+  function set(x){h.setAttribute('data-lang',x);h.lang=x;document.getElementById('bes').className=x==='es'?'on':'';document.getElementById('ben').className=x==='en'?'on':'';}
+  set(l);
+  document.getElementById('bes').onclick=function(){set('es')};
+  document.getElementById('ben').onclick=function(){set('en')};
+})();
+</script>
+</body>
+</html>
