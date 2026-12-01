@@ -3,6 +3,12 @@
   /* Don't redirect bots/crawlers — let them index the original page */
   if (/bot|crawler|spider|crawling|googlebot|bingbot|yandexbot|baiduspider|slurp|duckduckbot|facebookexternalhit|semrushbot|ahrefsbot/i.test(navigator.userAgent)) return;
 
+  /* Barra fija de SeaSon (todas las páginas que cargan este script) */
+  var sb = document.createElement('script');
+  sb.src = '/season-bar.js?v=1';
+  sb.defer = true;
+  document.head.appendChild(sb);
+
   /* Mapping ES page → EN page (relative to site root, no leading slash) */
   var ES_TO_EN = {
     '': 'en/',
