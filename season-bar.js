@@ -9,7 +9,7 @@
   } catch (e) {}
 
   var en = /^\/en(\/|$)/.test(p);
-  var ICON = 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/cb/9f/72cb9ff4-647f-0a46-61a7-36e81250eaaa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg';
+  var ICON = '/season/icon-192.webp';
   var HREF = en ? '/en/season/?utm_source=hijodelmar&utm_medium=barra' : '/season/?utm_source=hijodelmar&utm_medium=barra';
 
   var T = en ? {
