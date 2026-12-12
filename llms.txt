@@ -25,6 +25,8 @@
 - [Radio marítima en el mundo](https://www.hijodelmar.cl/guia-radio-maritima-mundo.html)
 - [Requisitos radioeléctricos en Chile](https://www.hijodelmar.cl/guia-radio-requisitos-chile.html)
 - [Todas las guías](https://www.hijodelmar.cl/guias.html)
+- [SeaSon: simulador de vela para iPhone y iPad (ES)](https://www.hijodelmar.cl/season/)
+- [SeaSon: sailing simulator for iPhone and iPad (EN)](https://www.hijodelmar.cl/en/season/)
 
 ## Sobre el autor y contacto
 - [Sobre mí](https://www.hijodelmar.cl/sobre-mi.html)

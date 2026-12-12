@@ -1,7 +1,7 @@
 /* season-bar.js — Hijo del Mar · barra fija de SeaSon (se puede cerrar) */
 (function () {
   var p = location.pathname;
-  if (/^\/season\//.test(p) || /404\.html$/.test(p) || /carousel/.test(p)) return;
+  if (/^\/(en\/)?season\//.test(p) || /404\.html$/.test(p) || /carousel/.test(p)) return;
   var KEY = 'hdm_seasonbar_closed', DAYS = 7;
   try {
     var t = parseInt(localStorage.getItem(KEY) || '0', 10);
@@ -10,7 +10,7 @@
 
   var en = /^\/en(\/|$)/.test(p);
   var ICON = 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/cb/9f/72cb9ff4-647f-0a46-61a7-36e81250eaaa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg';
-  var HREF = en ? '/season/?lang=en&utm_source=hijodelmar&utm_medium=barra' : '/season/?utm_source=hijodelmar&utm_medium=barra';
+  var HREF = en ? '/en/season/?utm_source=hijodelmar&utm_medium=barra' : '/season/?utm_source=hijodelmar&utm_medium=barra';
 
   var T = en ? {
     def: ['Learn to sail before you step aboard', 'SeaSon, the sailing simulator made by a ship captain'],
