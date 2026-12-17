@@ -29,12 +29,12 @@
   var policyUrl = isEn ? 'cookie-policy.html' : 'politica-cookies.html';
 
   var t = isEn ? {
-    msg: 'We use Google Analytics cookies to understand how visitors use this site. No personal data is shared with third parties.',
+    msg: 'We use anonymous measurement tools (Google Analytics and Microsoft Clarity) to improve the site. No personal data is shared with third parties.',
     policy: 'Cookie policy',
     accept: 'Accept',
     reject: 'Decline'
   } : {
-    msg: 'Usamos cookies de Google Analytics para entender cómo los visitantes usan el sitio. No se comparten datos personales con terceros.',
+    msg: 'Usamos herramientas de medición anónimas (Google Analytics y Microsoft Clarity) para mejorar la web. No se comparten datos personales con terceros.',
     policy: 'Política de cookies',
     accept: 'Aceptar',
     reject: 'Rechazar'

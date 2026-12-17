@@ -96,7 +96,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p>Una cookie es un pequeño archivo de texto que un sitio web guarda en tu navegador cuando lo visitas. Las cookies permiten que el sitio recuerde información sobre tu visita para que sea más fácil volver a visitarlo y que el sitio te resulte más útil.</p>
 
   <h2>Cookies que usamos</h2>
-  <p>Este sitio usa únicamente cookies de análisis de Google Analytics (GA4). No usamos cookies de publicidad, seguimiento entre sitios ni cookies de redes sociales de terceros.</p>
+  <p>Este sitio usa únicamente cookies de análisis de Google Analytics (GA4) y de Microsoft Clarity. No usamos cookies de publicidad, seguimiento entre sitios ni cookies de redes sociales de terceros.</p>
 
   <table>
     <thead>
@@ -121,6 +121,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <td>2 años</td>
       </tr>
       <tr>
+        <td><code>_clck</code></td>
+        <td>Microsoft Clarity</td>
+        <td>Identifica de forma anónima tu navegador para analizar cómo se usa el sitio (mapas de calor y grabaciones de sesión).</td>
+        <td>1 año</td>
+      </tr>
+      <tr>
+        <td><code>_clsk</code></td>
+        <td>Microsoft Clarity</td>
+        <td>Une las páginas que ves en una misma visita.</td>
+        <td>1 día</td>
+      </tr>
+      <tr>
         <td><code>hdm_cookie_consent</code></td>
         <td>hijodelmar.cl</td>
         <td>Guarda tu preferencia de consentimiento para no volver a preguntarte.</td>
@@ -129,10 +141,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </tbody>
   </table>
 
-  <p>La información recopilada por Google Analytics se usa exclusivamente para entender cómo los visitantes usan el sitio (páginas más visitadas, origen del tráfico, dispositivos). No se comparten datos personales identificables con terceros.</p>
+  <p>La información recopilada por Google Analytics y Microsoft Clarity se usa exclusivamente para entender cómo los visitantes usan el sitio (páginas más visitadas, origen del tráfico, dispositivos, cómo se desplazan y hacen clic las visitas en las páginas). Clarity oculta automáticamente los datos sensibles que se escriben en formularios. No se comparten datos personales identificables con terceros.</p>
 
   <h2>Tu consentimiento</h2>
-  <p>La primera vez que visitas el sitio aparece un banner en la parte inferior donde puedes aceptar o rechazar las cookies de análisis. Si rechazas, Google Analytics no se activa y no se instalan cookies de seguimiento en tu navegador.</p>
+  <p>La primera vez que visitas el sitio aparece un banner en la parte inferior donde puedes aceptar o rechazar las cookies de análisis. Si rechazas, Google Analytics y Microsoft Clarity no se activan y no se instalan cookies de seguimiento en tu navegador.</p>
   <p>Puedes cambiar tu preferencia en cualquier momento desde aquí:</p>
 
   <div class="consent-box">
@@ -177,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (v === 'granted') {
       status.textContent = 'Estado actual: Cookies de análisis aceptadas.';
     } else if (v === 'denied') {
-      status.textContent = 'Estado actual: Cookies de análisis rechazadas. Google Analytics no está activo.';
+      status.textContent = 'Estado actual: Cookies de análisis rechazadas. Google Analytics y Microsoft Clarity no están activos.';
     } else {
       status.textContent = 'Estado actual: No has indicado tu preferencia todavía.';
     }

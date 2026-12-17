@@ -96,7 +96,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p>A cookie is a small text file that a website saves to your browser when you visit it. Cookies allow the site to remember information about your visit, making it easier to return and more useful overall.</p>
 
   <h2>Cookies we use</h2>
-  <p>This site uses only Google Analytics (GA4) analytics cookies. We do not use advertising cookies, cross-site tracking, or social media third-party cookies.</p>
+  <p>This site uses only Google Analytics (GA4) and Microsoft Clarity analytics cookies. We do not use advertising cookies, cross-site tracking, or social media third-party cookies.</p>
 
   <table>
     <thead>
@@ -121,6 +121,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <td>2 years</td>
       </tr>
       <tr>
+        <td><code>_clck</code></td>
+        <td>Microsoft Clarity</td>
+        <td>Anonymously identifies your browser to analyse how the site is used (heatmaps and session recordings).</td>
+        <td>1 year</td>
+      </tr>
+      <tr>
+        <td><code>_clsk</code></td>
+        <td>Microsoft Clarity</td>
+        <td>Links the pages you view in a single visit.</td>
+        <td>1 day</td>
+      </tr>
+      <tr>
         <td><code>hdm_cookie_consent</code></td>
         <td>hijodelmar.cl</td>
         <td>Saves your consent preference so we don't ask you again.</td>
@@ -129,10 +141,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </tbody>
   </table>
 
-  <p>Information collected by Google Analytics is used solely to understand how visitors use the site (most visited pages, traffic source, devices). No personally identifiable data is shared with third parties.</p>
+  <p>Information collected by Google Analytics and Microsoft Clarity is used solely to understand how visitors use the site (most visited pages, traffic source, devices, and how visitors scroll and click on pages). Clarity automatically masks sensitive data typed into forms. No personally identifiable data is shared with third parties.</p>
 
   <h2>Your consent</h2>
-  <p>The first time you visit the site, a banner appears at the bottom where you can accept or decline analytics cookies. If you decline, Google Analytics is not activated and no tracking cookies are placed in your browser.</p>
+  <p>The first time you visit the site, a banner appears at the bottom where you can accept or decline analytics cookies. If you decline, Google Analytics and Microsoft Clarity are not activated and no tracking cookies are placed in your browser.</p>
   <p>You can change your preference at any time here:</p>
 
   <div class="consent-box">
@@ -177,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (v === 'granted') {
       status.textContent = 'Current status: Analytics cookies accepted.';
     } else if (v === 'denied') {
-      status.textContent = 'Current status: Analytics cookies declined. Google Analytics is not active.';
+      status.textContent = 'Current status: Analytics cookies declined. Google Analytics and Microsoft Clarity are not active.';
     } else {
       status.textContent = 'Current status: You have not set a preference yet.';
     }
