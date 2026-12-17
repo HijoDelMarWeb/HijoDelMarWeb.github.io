@@ -1,5 +1,5 @@
 (function () {
-  var KEY = 'hdm_cookie_consent';
+  var KEY = 'hdm_cookie_consent_v2';
   var lang = document.documentElement.lang === 'en' ? 'en' : 'es';
   var isEn = lang === 'en';
 
@@ -9,6 +9,7 @@
     if (typeof gtag === 'function') {
       gtag('consent', 'update', { analytics_storage: state });
     }
+    if (state === 'granted' && typeof window.hdmLoadGA === 'function') window.hdmLoadGA();
   }
 
   /* ── WhatsApp click tracking (todas las páginas) ────────────
