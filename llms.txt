@@ -1,43 +1,61 @@
 # Hijo del Mar
 
-> Asesoría náutica independiente en Chile, a cargo del Capitán Rodrigo Troncoso Peirano (Marino Mercante, 30 años de experiencia en pesca industrial, offshore y los canales del sur de Chile). Atención online y presencial; sitio bilingüe español/inglés. Las guías de trámites se basan en fuentes oficiales (Directemar, ChileAtiende, Reglamento General de Deportes Náuticos).
+> Asesoría náutica independiente en Chile del Capitán Rodrigo Troncoso (Capitán Costero Superior, 30 años de mar en pesca industrial, offshore y los canales del sur). Base en Horcón, Puchuncaví, Región de Valparaíso, Chile. Atención online y presencial; sitio bilingüe español/inglés. Las guías de trámites se basan en fuentes oficiales (Directemar, ChileAtiende, Reglamento General de Deportes Náuticos, TM-002).
+
+Contacto: contacto@hijodelmar.cl · WhatsApp +56 9 2395 6367
+Redes: Instagram, TikTok y YouTube @caphijodelmar
 
 ## Servicios
 - [Planificación de navegación](https://www.hijodelmar.cl/asesoria-navegacion.html)
 - [Equipos de seguridad](https://www.hijodelmar.cl/asesoria-seguridad.html)
 - [Electrónica náutica](https://www.hijodelmar.cl/asesoria-electronica.html)
 - [Supervivencia en el mar](https://www.hijodelmar.cl/asesoria-supervivencia.html)
-- [Ayuda en selección de embarcaciones](https://www.hijodelmar.cl/asesoria-compra-embarcacion.html)
+- [Compra de embarcaciones usadas](https://www.hijodelmar.cl/asesoria-compra-embarcacion.html)
 - [Survey de embarcación](https://www.hijodelmar.cl/survey-embarcacion.html)
 - [Precios](https://www.hijodelmar.cl/precios.html)
+- [Preguntas frecuentes](https://www.hijodelmar.cl/faq.html)
 
-## Guías principales
-- [Licencia náutica en Chile](https://www.hijodelmar.cl/guia-licencia-nautica-chile.html)
-- [Inscripción de embarcación en Directemar](https://www.hijodelmar.cl/guia-inscripcion-directemar-chile.html)
-- [Zarpe en Chile](https://www.hijodelmar.cl/guia-zarpe-chile.html)
-- [Seguro de embarcación](https://www.hijodelmar.cl/guia-seguro-embarcacion-chile.html)
-- [Survey náutico](https://www.hijodelmar.cl/guia-survey-nautico.html)
-- [EPIRB: qué es y cómo funciona](https://www.hijodelmar.cl/guia-epirb-que-es.html)
-- [AIS marino](https://www.hijodelmar.cl/guia-ais-sistema-identificacion.html)
-- [Cómo planificar una travesía en velero](https://www.hijodelmar.cl/guia-como-planificar-travesia-velero.html)
-- [Navegar en la Patagonia chilena](https://www.hijodelmar.cl/guia-navegar-patagonia-chile.html)
-- [Marinas de Chile](https://www.hijodelmar.cl/guia-marinas-chile.html)
-- [Radio marítima en el mundo](https://www.hijodelmar.cl/guia-radio-maritima-mundo.html)
-- [Requisitos radioeléctricos en Chile](https://www.hijodelmar.cl/guia-radio-requisitos-chile.html)
-- [Todas las guías](https://www.hijodelmar.cl/guias.html)
-- [SeaSon: simulador de vela para iPhone y iPad (ES)](https://www.hijodelmar.cl/season/)
-- [SeaSon: sailing simulator for iPhone and iPad (EN)](https://www.hijodelmar.cl/en/season/)
+## Guías (27, con su versión en inglés)
+- [AIS: Sistema de Identificación Automática para Embarcaciones](https://www.hijodelmar.cl/guia-ais-sistema-identificacion.html): Qué es el AIS, diferencia entre clase A y B, receptor vs transpondedor y sus límites. ([EN](https://www.hijodelmar.cl/en/guia-ais-automatic-identification.html))
+- [Cómo Navegar los Canales del Sur de Chile](https://www.hijodelmar.cl/guia-canales-sur-chile.html): Rutas, fondeaderos, clima y peligros de los canales australes de Chile. ([EN](https://www.hijodelmar.cl/en/guia-canales-sur-chile.html))
+- [Carta Náutica SHOA en Chile: Qué Puedes Descargar Gratis (y Qué No)](https://www.hijodelmar.cl/guia-carta-nautica-shoa-chile.html): Qué publica el SHOA gratis (avisos, catálogos, símbolos) y qué cartas son de pago. ([EN](https://www.hijodelmar.cl/en/guia-nautical-charts-shoa-chile.html))
+- [Cómo Comprar un Velero en Chile](https://www.hijodelmar.cl/guia-como-comprar-velero-chile.html): Mercado, inspección, trámites y errores costosos al comprar un velero usado en Chile. ([EN](https://www.hijodelmar.cl/en/guia-how-to-buy-sailboat-chile.html))
+- [Cómo Empezar a Navegar en Velero en Chile](https://www.hijodelmar.cl/guia-como-empezar-navegar-velero-chile.html): Para principiantes: licencia, cómo ganar experiencia sin comprar barco y zonas seguras. ([EN](https://www.hijodelmar.cl/en/guia-how-to-start-sailing-chile.html))
+- [Cómo Planificar una Travesía en Velero](https://www.hijodelmar.cl/guia-como-planificar-travesia-velero.html): Ruta, clima, equipamiento, documentación y contingencias para planificar una travesía. ([EN](https://www.hijodelmar.cl/en/guia-como-planificar-travesia-velero.html))
+- [Electrónica Náutica Básica para Principiantes](https://www.hijodelmar.cl/guia-electronica-nautica-principiantes.html): Chartplotter, VHF, AIS, EPIRB y PLB: qué electrónica necesitas a bordo y cuánto cuesta. ([EN](https://www.hijodelmar.cl/en/guia-marine-electronics-beginners.html))
+- [¿Qué es un EPIRB y Por Qué tu Embarcación lo Necesita?](https://www.hijodelmar.cl/guia-epirb-que-es.html): Qué es la baliza EPIRB, cómo activa el rescate vía satélite y si es obligatoria. ([EN](https://www.hijodelmar.cl/en/guia-epirb-que-es.html))
+- [Equipamiento de Seguridad Obligatorio en Embarcaciones Chile](https://www.hijodelmar.cl/guia-equipamiento-seguridad-chile.html): Equipamiento de seguridad obligatorio según Directemar: chalecos, bengalas, EPIRB y más. ([EN](https://www.hijodelmar.cl/en/guia-safety-equipment-chile.html))
+- [7 Errores al Comprar un Velero Usado en Chile](https://www.hijodelmar.cl/guia-errores-comprar-velero.html): Siete errores caros al comprar un velero usado y cómo evitarlos. ([EN](https://www.hijodelmar.cl/en/guia-errores-comprar-velero.html))
+- [Hombre al Agua: Procedimiento y Equipamiento de Rescate](https://www.hijodelmar.cl/guia-hombre-al-agua.html): Procedimiento paso a paso para rescatar a un tripulante que cae al agua y equipamiento mínimo. ([EN](https://www.hijodelmar.cl/en/guia-man-overboard.html))
+- [Inscripción de Embarcación en Directemar Chile](https://www.hijodelmar.cl/guia-inscripcion-directemar-chile.html): Quién debe inscribir una embarcación deportiva, documentos, plazos y certificado de nave. ([EN](https://www.hijodelmar.cl/en/guia-directemar-registration-chile.html))
+- [Licencia Náutica en Chile: Patrón de Bahía, Capitán Costero y de Alta Mar](https://www.hijodelmar.cl/guia-licencia-nautica-chile.html): Qué licencia necesitas para tu lancha o velero: Patrón de Bahía, Capitán Costero y de Alta Mar, edades, alcance y vigencia. ([EN](https://www.hijodelmar.cl/en/guia-nautical-license-chile.html))
+- [Marinas de Chile: Dónde Amarrar tu Velero](https://www.hijodelmar.cl/guia-marinas-chile.html): Marinas y clubes de yates de Chile de norte a sur, con contacto; no es un listado oficial. ([EN](https://www.hijodelmar.cl/en/guia-marinas-chile.html))
+- [Meteorología para Navegantes: Cómo Leer el Tiempo Antes de Zarpar](https://www.hijodelmar.cl/guia-meteorologia-navegantes.html): Fuentes meteorológicas para navegar en Chile, cómo leer el pronóstico y cuándo no zarpar. ([EN](https://www.hijodelmar.cl/en/guia-weather-sailing-chile.html))
+- [Navegar en Chile: Lo que Debes Saber Antes de Llegar](https://www.hijodelmar.cl/guia-navegar-en-chile.html): Trámites, rutas, temporadas y consejos prácticos antes de navegar en Chile. ([EN](https://www.hijodelmar.cl/en/guia-sailing-chile.html))
+- [Navegar la Patagonia: Consejos de un Experto Local](https://www.hijodelmar.cl/guia-navegar-patagonia-chile.html): Pasos, clima, temporadas y fondeaderos de las islas y canales del sur; con fuentes oficiales. ([EN](https://www.hijodelmar.cl/en/guia-sailing-patagonia.html))
+- [PLB: Baliza Personal de Localización · Qué Es y Cómo Usarla](https://www.hijodelmar.cl/guia-plb-baliza-personal.html): Qué es un PLB, en qué se diferencia del EPIRB y cómo activarlo en una emergencia. ([EN](https://www.hijodelmar.cl/en/guia-plb-personal-locator-beacon.html))
+- [Radio Marítima en el Mundo](https://www.hijodelmar.cl/guia-radio-maritima-mundo.html): Radio marítima mundial: GMDSS, zonas A1 a A4, MMSI, certificados de operador y registro. ([EN](https://www.hijodelmar.cl/en/guia-marine-radio-worldwide.html))
+- [Requisitos Radioeléctricos en Chile](https://www.hijodelmar.cl/guia-radio-requisitos-chile.html): Equipamiento radioeléctrico, certificados de operador y documentos que exige Chile a embarcaciones deportivas. ([EN](https://www.hijodelmar.cl/en/guia-marine-radio-requirements-chile.html))
+- [¿Qué es un SART y Cómo Guía a los Rescatistas Hacia Ti?](https://www.hijodelmar.cl/guia-sart-respondedor-radar.html): Qué es un SART y cómo muestra 12 puntos en el radar de buques cercanos para guiar el rescate. ([EN](https://www.hijodelmar.cl/en/guia-sart-respondedor-radar.html))
+- [Secado de Casco por Vacío: Lo que el Survey No Siempre Te Dice](https://www.hijodelmar.cl/guia-secado-casco-vacio-osmosis.html): Detectar osmosis, interpretar el survey y decidir si conviene el secado de casco al vacío. ([EN](https://www.hijodelmar.cl/en/guia-secado-casco-vacio-osmosis.html))
+- [Seguro de Embarcación en Chile: Guía Práctica](https://www.hijodelmar.cl/guia-seguro-embarcacion-chile.html): Tipos de cobertura, aseguradoras, qué cubre y qué no el seguro de una embarcación en Chile. ([EN](https://www.hijodelmar.cl/en/guia-boat-insurance-chile.html))
+- [Survey Náutico: Qué Es y Cuándo Lo Necesitas](https://www.hijodelmar.cl/guia-survey-nautico.html): Qué es un survey náutico, cuándo lo necesitas y en qué se diferencia de una asesoría de compra. ([EN](https://www.hijodelmar.cl/en/guia-survey-nautico.html))
+- [Velero vs Lancha:¿Cuál Comprar en Chile?](https://www.hijodelmar.cl/guia-velero-vs-lancha.html): Diferencias reales entre velero y lancha y cuál conviene comprar en Chile. ([EN](https://www.hijodelmar.cl/en/guia-velero-vs-lancha.html))
+- [Radio VHF Marino: Guía Completa para Navegantes](https://www.hijodelmar.cl/guia-vhf-marino.html): Cómo usar el VHF: canal 16, llamadas MAYDAY, sistema DSC y requisitos legales. ([EN](https://www.hijodelmar.cl/en/guia-vhf-marine-radio.html))
+- [Zarpe en Chile: Qué Exige la Norma para Embarcaciones Deportivas](https://www.hijodelmar.cl/guia-zarpe-chile.html): Qué exigen el Reglamento y la Circular A-41/013 para el zarpe y cómo funciona el zarpe en línea. ([EN](https://www.hijodelmar.cl/en/guia-zarpe-sailing-chile.html))
 
 ## Sobre el autor y contacto
 - [Sobre mí](https://www.hijodelmar.cl/sobre-mi.html)
 - [Contacto](https://www.hijodelmar.cl/contacto.html)
+- [Todas las guías](https://www.hijodelmar.cl/guias.html)
+
+## SeaSon
+- [SeaSon: simulador de vela para iPhone y iPad (ES)](https://www.hijodelmar.cl/season/)
+- [SeaSon: sailing simulator for iPhone and iPad (EN)](https://www.hijodelmar.cl/en/season/)
 
 ## English
 - [Home](https://www.hijodelmar.cl/en/)
+- [About](https://www.hijodelmar.cl/en/about.html)
 - [Guides](https://www.hijodelmar.cl/en/guias.html)
-- [Boating license in Chile](https://www.hijodelmar.cl/en/guia-nautical-license-chile.html)
-- [Boat registration with Directemar](https://www.hijodelmar.cl/en/guia-directemar-registration-chile.html)
-- [Zarpe in Chile](https://www.hijodelmar.cl/en/guia-zarpe-sailing-chile.html)
-- [Marinas of Chile](https://www.hijodelmar.cl/en/guia-marinas-chile.html)
-- [Marine radio worldwide](https://www.hijodelmar.cl/en/guia-marine-radio-worldwide.html)
-- [Radio requirements in Chile](https://www.hijodelmar.cl/en/guia-marine-radio-requirements-chile.html)
+- [FAQ](https://www.hijodelmar.cl/en/faq.html)
+- [Contact](https://www.hijodelmar.cl/en/contact.html)

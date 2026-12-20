@@ -40,7 +40,7 @@ Inspector de embarcaciones (Marine surveyor)
 ## 5. Descripción del negocio (máx. 750 caracteres)
 
 ```
-Asesoría náutica en Chile con 30 años de experiencia real en el mar. El Capitán Rodrigo Troncoso Peirano —Marino Mercante con trayectoria en pesca industrial, offshore (Angola, Brasil, Ghana, Venezuela) y navegación en los canales del sur de Chile— ofrece asesorías personalizadas en planificación de navegación, seguridad a bordo, compra de embarcaciones usadas, electrónica náutica y survey náutico.
+Asesoría náutica en Chile con 30 años de experiencia real en el mar. El Capitán Rodrigo Troncoso Peirano —Capitán Costero Superior con trayectoria en pesca industrial, offshore (Angola, Brasil, Ghana, Venezuela) y navegación en los canales del sur de Chile— ofrece asesorías personalizadas en planificación de navegación, seguridad a bordo, compra de embarcaciones usadas, electrónica náutica y survey náutico.
 
 Atención online y presencial en todo Chile. Sin intermediarios ni bots: hablas directamente con el capitán. Próximamente: experiencias de navegación en velero por los canales del sur de Chile.
 ```

@@ -14,7 +14,7 @@ Este es un medio, así que el enfoque correcto es ofrecer contenido o experienci
 
 > Hola equipo de MundoMaritimo,
 >
-> Mi nombre es Rodrigo Troncoso, Capitán de Marina Mercante con 30 años de experiencia navegando, incluyendo varias temporadas en los canales australes y la Patagonia chilena. Llevo un sitio (hijodelmar.cl) donde publico guías prácticas de navegación, seguridad y compra de embarcaciones para navegantes en Chile.
+> Mi nombre es Rodrigo Troncoso, Capitán Costero Superior con 30 años de experiencia navegando, incluyendo varias temporadas en los canales australes y la Patagonia chilena. Llevo un sitio (hijodelmar.cl) donde publico guías prácticas de navegación, seguridad y compra de embarcaciones para navegantes en Chile.
 >
 > Les escribo porque noté que cubren temas de navegación y cabotaje en el sur, y creo que algunas de mis guías podrían ser un buen recurso para complementar sus artículos o para sus lectores — por ejemplo, tengo guías detalladas sobre navegación en la Patagonia, meteorología para navegantes (incluyendo el Puelche y los williwaws de los canales), y equipamiento de seguridad obligatorio.
 >
@@ -26,7 +26,7 @@ Este es un medio, así que el enfoque correcto es ofrecer contenido o experienci
 > Quedo atento. Gracias por el trabajo que hacen difundiendo la cultura náutica en Chile.
 >
 > Rodrigo Troncoso Peirano
-> Capitán de Marina Mercante
+> Capitán Costero Superior
 > hijodelmar.cl · contacto@hijodelmar.cl
 
 ---
