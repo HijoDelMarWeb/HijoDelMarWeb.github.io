@@ -107,7 +107,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .warning-box strong { color: #bc4b4b; }
 
   /* Zone cards */
-  .zone-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 1.5rem 0; }
+  .zone-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 1.5rem 0; }
   .zone-card { background: #f2ecdb; border: 1px solid rgba(196,162,100,0.12); border-radius: 4px; padding: 1.25rem; }
   .zone-card.z-offshore { border-color: rgba(196,162,100,0.45); background: #f4f0e4; }
   .z-badge { font-size: 9px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #856527; margin-bottom: 8px; }
@@ -122,6 +122,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .eq-table tr:last-child td { border-bottom: none; }
   .eq-table td:first-child { color: #5c7086; font-weight: 600; }
   .tag-si { display: inline-block; padding: 2px 7px; background: rgba(60,160,80,0.12); border: 1px solid rgba(60,160,80,0.3); border-radius: 3px; color: #3e7d4b; font-size: 10px; font-weight: 700; }
+  .tag-rec { display: inline-block; padding: 2px 7px; background: rgba(196,162,100,0.14); border: 1px solid rgba(196,162,100,0.4); border-radius: 3px; color: #856527; font-size: 10px; font-weight: 700; }
   .tag-no { display: inline-block; padding: 2px 7px; background: rgba(196,162,100,0.07); border: 1px solid rgba(196,162,100,0.2); border-radius: 3px; color: #4a6278; font-size: 10px; font-weight: 700; }
 
   /* Equipment cards */
@@ -203,8 +204,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   },
   "url": "https://www.hijodelmar.cl/guia-equipamiento-seguridad-chile.html",
   "inLanguage": "es-CL",
-  "datePublished": "2026-07-02",
-  "dateModified": "2026-12-19",
+  "datePublished": "2026-07-02T12:00:00-03:00",
+  "dateModified": "2026-12-19T12:00:00-03:00",
   "image": {
     "@type": "ImageObject",
     "url": "https://www.hijodelmar.cl/og-hijodelmar-es.jpg",
@@ -213,7 +214,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
 }</script>
 
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -222,7 +224,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "¿Qué equipamiento de seguridad es obligatorio en Chile para navegar en velero?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Depende de la zona de navegación. Para navegación costera (hasta 12 mn de la costa) se exige como mínimo: chalecos salvavidas para cada tripulante, aro salvavidas con rabiza, bengalas de mano (mínimo 2), bengalas paracaídas (mínimo 2), extintor marino, bomba de achique, ancla con cadena y orinque, equipo de fondeo, linterna estanca y bocina de niebla. Para zonas oceánicas (más de 12 mn) se agregan: balsa salvavidas homologada, EPIRB clase 1 (activación automática), SART o AIS-SART, radio VHF con DSC y equipo adicional. Directemar puede solicitar inspección antes de emitir el Zarpe para travesías extensas."
+        "text": "Depende de la clasificación de la embarcación (Circular A-41/014 de Directemar): Bahía, Costera 12 MN, Costera 60 MN o Alta mar. En Costera 12 MN se exige como mínimo: un chaleco por persona, aro con luz de autoencendido, 2 bengalas de mano y 2 con paracaídas, extintor, bomba de achique manual, maniobra de fondeo, linterna estanca, bocina de niebla, botiquín, VHF con LLSD y GPS. Costera 60 MN y Alta mar agregan balsa salvavidas y EPIRB (en Costera 12 MN son recomendables), y Alta mar suma además SART y AIS. Confirma siempre el detalle con tu Capitanía de Puerto."
       }
     },
     {
@@ -230,7 +232,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "¿Cuántos chalecos salvavidas necesito en mi embarcación en Chile?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Directemar exige un chaleco salvavidas por cada persona a bordo, más un 10% adicional como reserva (con un mínimo de 1 chaleco extra en embarcaciones con menos de 10 personas). Los chalecos deben ser de tipo homologado para uso marino — no valen los chalecos de kayak o deportivos no certificados. Para navegación oceánica se recomienda chaleco con arnés integrado y sistema de activación automática (tipo 150N o 275N)."
+        "text": "Un chaleco por cada persona a bordo (la cantidad debe ser igual o superior al total de la tripulación; se recomienda llevar uno extra). Deben ser de tallas ajustables a toda la tripulación, estar autorizados por la Autoridad Marítima o certificados ISO 12402 (150 N en Costera y Alta mar, 100 N en Bahía) e incorporar silbato. No valen los chalecos de kayak o deportivos sin certificación marina."
       }
     },
     {
@@ -238,7 +240,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "¿Es obligatorio llevar EPIRB en Chile?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El EPIRB es obligatorio para navegación oceánica (más de 12 millas de la costa) y para obtener el Zarpe en rutas extensas. Para navegación costera restringida no es obligatorio por reglamento, pero es altamente recomendado. Directemar exige que los EPIRB estén registrados con los datos del barco y el propietario en el sistema de MRCC Chile. Un EPIRB sin registrar no sirve de nada en una emergencia — el registro es gratuito y tarda menos de una hora."
+        "text": "Es obligatorio en las embarcaciones clasificadas Costera 60 MN y Alta mar; en Costera 12 MN es recomendable y en Bahía no se exige. Las embarcaciones costeras pueden reemplazarlo por un localizador GPS satelital tipo SPOT. En cualquier caso, el equipo debe estar registrado con los datos de la embarcación y su propietario ante la Autoridad Marítima: una baliza sin registrar dificulta el rescate."
       }
     },
     {
@@ -246,11 +248,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "¿Qué bengalas necesito llevar en mi velero en Chile?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Para zona costera: mínimo 2 bengalas de mano (tipo I — rojo intenso) y 2 bengalas paracaídas. Para zona oceánica: mínimo 4 bengalas de mano y 4 paracaídas. Las bengalas tienen fecha de vencimiento (generalmente 3 años desde fabricación) — las bengalas vencidas no cumplen el requisito aunque funcionen. Un kit de señales completo para offshore suele incluir además espejo de señales y tinte naranja para mar."
+        "text": "En Costera 12 MN y Costera 60 MN: mínimo 2 bengalas de mano rojas y 2 bengalas con paracaídas. En Alta mar: 4 y 4. Además, 2 señales fumígenas flotantes naranja en Costera 60 MN y 4 en Alta mar. Todas deben tener su fecha de expiración vigente: una bengala vencida no cumple el requisito aunque funcione."
       }
     }
   ]
-}</script>
+}
+</script>
 <script src="/lang-detect.js"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2472289282343962" crossorigin="anonymous"></script>
 <script type="application/ld+json">{
@@ -328,9 +331,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="nav-dropdown nav-downloads">
       <button class="nav-dropdown-toggle">&#8595; Descargas Gratis</button>
       <div class="nav-dropdown-menu">
-        <div class="nav-dropdown-header">Descargas Gratuitas</div>
+        <div class="nav-dropdown-header">Descargas Gratis</div>
         <a href="/season/" class="nav-dropdown-item"><i class="ti ti-device-mobile"></i>SeaSon: simulador de vela (App Store)</a>
-        <a href="/checklist-compra-velero.pdf" class="nav-dropdown-item" download><i class="ti ti-file-download"></i>Check list para survey de velero</a>
+        <a href="/checklist-compra-velero.pdf" class="nav-dropdown-item" download><i class="ti ti-file-download"></i>Checklist para survey de velero</a>
       </div>
     </div>
     <div class="lang-picker" id="langPicker">
@@ -357,70 +360,53 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <article class="article-body">
 
-  <div class="hdm-answer"><strong>Respuesta corta:</strong> Depende de tu zona de navegación. En navegación costera (hasta 12 millas de la costa) se exige como mínimo un chaleco salvavidas por tripulante, aro con rabiza, bengalas, extintor, bomba de achique y equipo de fondeo.</div>
+  <div class="hdm-answer"><strong>Respuesta corta:</strong> Depende de la clasificación de tu embarcación: Bahía, Costera 12 MN, Costera 60 MN o Alta mar (Circular A-41/014). Todas llevan un chaleco por persona; la balsa salvavidas y el EPIRB son obligatorios desde Costera 60 MN.</div>
 <p>Una de las cosas que más me llama la atención cuando reviso embarcaciones en Chile es la cantidad de barcos que navegan sin el equipamiento de seguridad completo — no por descuido deliberado, sino porque los requisitos exactos dependen de la zona de navegación y la información disponible en la web mezcla distintos países y contextos.</p>
 
   <p>Esta guía cubre lo que Directemar exige en Chile para navegación recreacional, dividido por zona. Los requisitos son los vigentes al momento de escritura — siempre contrasta con la Capitanía de Puerto de tu zona, ya que Directemar puede actualizar las tablas.</p>
 
   <h2>Las zonas de navegación en Chile</h2>
 
-  <p>Directemar divide la navegación en tres grandes categorías que determinan el equipamiento mínimo exigido:</p>
+  <p>Directemar clasifica las embarcaciones deportivas en cuatro categorías que determinan el equipamiento mínimo exigido:</p>
 
   <div class="zone-grid">
     <div class="zone-card">
       <div class="z-badge">Zona 1</div>
-      <div class="z-name">Navegación Restringida</div>
-      <div class="z-range">Aguas interiores y caletas hasta 3 mn de la costa</div>
-      <div class="z-desc">Lagos, ríos, canales interiores y zonas de maniobra portuaria. Requisitos mínimos — aplica a lanchas de recreo en lagos y ríos.</div>
+      <div class="z-name">Bahía</div>
+      <div class="z-range">Aguas protegidas (bahías)</div>
+      <div class="z-desc">Embarcaciones inscritas como de bahía. Equipamiento mínimo; la tripulación lleva el salvavidas puesto de forma permanente.</div>
     </div>
     <div class="zone-card">
       <div class="z-badge">Zona 2</div>
-      <div class="z-name">Navegación Costera</div>
+      <div class="z-name">Costera 12 MN</div>
       <div class="z-range">Hasta 12 millas náuticas de la costa</div>
-      <div class="z-desc">La zona de la mayoría de los veleros y lanchas que navegan en el Pacífico chileno entre puertos costeros. Requisitos intermedios.</div>
+      <div class="z-desc">La mayoría de los veleros y lanchas que navegan entre puertos costeros. En esta clase la balsa y el EPIRB son recomendables, no obligatorios.</div>
+    </div>
+    <div class="zone-card">
+      <div class="z-badge">Zona 3</div>
+      <div class="z-name">Costera 60 MN</div>
+      <div class="z-range">Hasta 60 millas náuticas de la costa</div>
+      <div class="z-desc">También permite ir a Juan Fernández en grupo o regata con un dispositivo de salvamento de apoyo. Balsa salvavidas y EPIRB obligatorios.</div>
     </div>
     <div class="zone-card z-offshore">
-      <div class="z-badge">Zona 3 · Mayor exigencia</div>
-      <div class="z-name">Navegación Oceánica</div>
-      <div class="z-range">Más de 12 millas náuticas de la costa</div>
-      <div class="z-desc">Travesías oceánicas, navegación offshore, canales australes en zonas expuestas. Equipamiento completo de sobrevivencia exigido.</div>
+      <div class="z-badge">Zona 4 · Mayor exigencia</div>
+      <div class="z-name">Alta mar</div>
+      <div class="z-range">Sin límite de distancia a la costa</div>
+      <div class="z-desc">Travesías oceánicas. Equipamiento completo de supervivencia, incluidos SART y AIS.</div>
     </div>
   </div>
 
   <div class="info-box">
-    <p><strong>Los canales australes tienen su particularidad.</strong> Aunque muchos sectores de los canales de Magallanes están protegidos y a menos de 12 mn de costa, Directemar puede clasificar la travesía completa como oceánica para efectos del equipamiento requerido en el Zarpe — especialmente si la ruta cruza zonas expuestas como el Golfo de Penas o sectores sin abrigo por más de 12 mn.</p>
+    <p><strong>Los canales australes tienen su particularidad.</strong> Aunque muchos sectores de los canales de Magallanes están protegidos y a menos de 12 mn de costa, Directemar puede clasificar la travesía completa con exigencias de alta mar para efectos del equipamiento requerido en el Zarpe — especialmente si la ruta cruza zonas expuestas como el Golfo de Penas o sectores sin abrigo por más de 12 mn.</p>
   </div>
 
-  <h2>Tabla de equipamiento por zona</h2>
+  <h2>Tabla de equipamiento por clasificación</h2>
 
   <table class="eq-table">
-    <thead>
-      <tr>
-        <th>Equipamiento</th>
-        <th>Restringida</th>
-        <th>Costera</th>
-        <th>Oceánica</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Chalecos salvavidas (1 por tripulante + 10%)</td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Aro salvavidas con rabiza (30 m)</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Bengalas de mano (rojo) — mínimo 2 / 4</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">2</span></td><td><span class="tag-si">4</span></td></tr>
-      <tr><td>Bengalas paracaídas — mínimo 2 / 4</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">2</span></td><td><span class="tag-si">4</span></td></tr>
-      <tr><td>Extintor marino (aprobado)</td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Bomba de achique manual</td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Ancla + cadena + orinque</td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Bocina de niebla</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Linterna estanca</td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Luces de navegación reglamentarias</td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Radio VHF marino con DSC (canal 16)</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Botiquín de primeros auxilios marino</td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Balsa salvavidas homologada SOLAS</td><td><span class="tag-no">NO</span></td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>EPIRB clase 1 (activación automática) registrado</td><td><span class="tag-no">NO</span></td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>SART o AIS-SART</td><td><span class="tag-no">NO</span></td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td></tr>
-      <tr><td>Arneses y líneas de vida en cubierta</td><td><span class="tag-no">NO</span></td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td></tr>
-    </tbody>
+    <thead><tr><th>Equipamiento</th><th>Bahía</th><th>Costera 12 MN</th><th>Costera 60 MN</th><th>Alta mar</th></tr></thead>
+    <tbody><tr><td>Chalecos salvavidas (uno por persona a bordo)</td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Aro o herradura con luz de autoencendido</td><td><span class="tag-no" style="white-space:normal">R vela · SÍ* motor</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Bengalas de mano rojas</td><td><span class="tag-no" style="white-space:normal">NO vela · 2* motor</span></td><td><span class="tag-si">2</span></td><td><span class="tag-si">2</span></td><td><span class="tag-si">4</span></td></tr><tr><td>Bengalas con paracaídas rojas</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">2</span></td><td><span class="tag-si">2</span></td><td><span class="tag-si">4</span></td></tr><tr><td>Señales fumígenas flotantes naranja</td><td><span class="tag-no">NO</span></td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">2</span></td><td><span class="tag-si">4</span></td></tr><tr><td>Extintor de incendios</td><td><span class="tag-no" style="white-space:normal">NO vela · 1* motor</span></td><td><span class="tag-si">1</span></td><td><span class="tag-si">1</span></td><td><span class="tag-si">2</span></td></tr><tr><td>Bomba de achique manual</td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Bocina de niebla</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Linterna estanca</td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">1</span></td><td><span class="tag-si">1</span></td><td><span class="tag-si">2</span></td></tr><tr><td>Maniobra de fondeo (ancla y cabo)</td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Botiquín (Anexo B de la circular)</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>VHF fijo con LLSD (DSC)</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Balsa salvavidas</td><td><span class="tag-no">NO</span></td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>EPIRB o RLS registrada</td><td><span class="tag-no">NO</span></td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>SART (respondedor de radar)</td><td><span class="tag-no">NO</span></td><td><span class="tag-no">NO</span></td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>AIS</td><td><span class="tag-no">NO</span></td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Radar</td><td><span class="tag-no">NO</span></td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Arnés de seguridad</td><td><span class="tag-no">NO</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Línea de seguridad en cubierta</td><td><span class="tag-no">NO</span></td><td><span class="tag-rec">Rec.</span></td><td><span class="tag-si">SÍ</span></td><td><span class="tag-si">SÍ</span></td></tr><tr><td>Traje antiexposición de supervivencia</td><td><span class="tag-no">NO</span></td><td><span class="tag-no">NO</span></td><td><span class="tag-rec">Rec.**</span></td><td><span class="tag-rec">Rec.**</span></td></tr></tbody>
   </table>
+  <p style="font-size:12.5px;color:#5c7086;">* Cuando las características de la embarcación permitan estibarlo. ** Al navegar en aguas australes o antárticas. «Rec.» = recomendable, no obligatorio. Fuente: Anexo A de la Circular A-41/014 de Directemar (actualización de octubre de 2019).</p>
 
   <div class="warning-box">
     <p><strong>Las bengalas vencidas no cumplen el requisito.</strong> Tienen fecha de caducidad impresa (generalmente 3 años desde fabricación). Una bengala vencida puede estar presente en el barco, pero no cuenta para el requisito reglamentario en una inspección — y tampoco se puede confiar en que funcione cuando más se necesita.</p>
@@ -432,26 +418,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="eq-card">
       <div class="eq-icon"><i class="ti ti-life-buoy"></i></div>
       <div class="eq-name">Chalecos salvavidas</div>
-      <div class="eq-spec">1 por tripulante + mínimo 1 extra · Homologados uso marino</div>
-      <div class="eq-desc">No sirven los chalecos de kayak o náutica fluvial sin certificación marina. Para offshore: tipo 150N o 275N con arnés integrado, luz de localización y reflectores. El cilindro de gas debe estar vigente y la pastilla de sal intacta en los automáticos.</div>
+      <div class="eq-spec">Uno por persona a bordo (se recomienda uno extra) · Homologados uso marino</div>
+      <div class="eq-desc">No sirven los chalecos de kayak o náutica fluvial sin certificación marina. Para Costera y Alta mar la norma exige 150 N (ISO 12402-3); para offshore conviene además arnés integrado, luz de localización y reflectores. El cilindro de gas debe estar vigente y la pastilla de sal intacta en los automáticos.</div>
     </div>
     <div class="eq-card">
       <div class="eq-icon"><i class="ti ti-circle-dot"></i></div>
       <div class="eq-name">EPIRB</div>
-      <div class="eq-spec">Clase 1 (float-free) para oceánica · Registrado en MRCC Chile</div>
+      <div class="eq-spec">Obligatorio en Costera 60 MN y Alta mar · Registrado</div>
       <div class="eq-desc">El EPIRB debe estar registrado con datos actualizados del barco y propietario en el sistema Cospas-Sarsat/MRCC Chile. Sin registro, la señal llega pero no tienen a quién buscar. El registro es gratuito en el sitio de la Armada. La batería tiene fecha de vencimiento — revisar cada 2 años.</div>
     </div>
     <div class="eq-card">
       <div class="eq-icon"><i class="ti ti-ship"></i></div>
       <div class="eq-name">Balsa salvavidas</div>
-      <div class="eq-spec">SOLAS o ISO 9650 · Capacidad = total tripulantes · Revisión anual</div>
+      <div class="eq-spec">SOLAS, ORC, ISAF o ISO 9650 · Capacidad = total tripulantes · Revisión anual</div>
       <div class="eq-desc">La balsa debe ir en porta-balsas de fácil acceso o en canister asegurado en cubierta. No puede ir encerrada en un coffin de difícil apertura bajo emergencia. Revisión anual en taller certificado — el sticker de revisión es lo que verifican en la inspección.</div>
     </div>
     <div class="eq-card">
       <div class="eq-icon"><i class="ti ti-radio"></i></div>
       <div class="eq-name">Radio VHF con DSC</div>
       <div class="eq-spec">Canal 16 obligatorio · DSC con MMSI registrado</div>
-      <div class="eq-desc">El MMSI del VHF debe estar registrado en Directemar (trámite simple y gratuito). Sin MMSI registrado, la llamada de socorro DSC llega pero no identifican la embarcación. VHF portátil de respaldo es altamente recomendado para oceánica, con sus propias baterías cargadas.</div>
+      <div class="eq-desc">El MMSI del VHF debe estar registrado en Directemar (trámite simple y gratuito). Sin MMSI registrado, la llamada de socorro DSC llega pero no identifican la embarcación. VHF portátil de respaldo es altamente recomendado en Costera 60 MN y Alta mar, con sus propias baterías cargadas.</div>
     </div>
     <div class="eq-card">
       <div class="eq-icon"><i class="ti ti-flame"></i></div>
@@ -463,7 +449,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="eq-icon"><i class="ti ti-first-aid-kit"></i></div>
       <div class="eq-name">Botiquín marino</div>
       <div class="eq-spec">Contenido según SOLAS o equivalente Directemar</div>
-      <div class="eq-desc">El botiquín marino va más allá del botiquín doméstico. Para oceánica: medicación para sutura, antibióticos, analgésicos potentes, solución salina IV (en viajes muy remotos), vendajes compresivos, torniquete y manual de medicina de a bordo. Revisar fechas de vencimiento de cada elemento.</div>
+      <div class="eq-desc">El botiquín marino va más allá del botiquín doméstico. Para Alta mar: medicación para sutura, antibióticos, analgésicos potentes, solución salina IV (en viajes muy remotos), vendajes compresivos, torniquete y manual de medicina de a bordo. Revisar fechas de vencimiento de cada elemento.</div>
     </div>
   </div>
 
@@ -506,10 +492,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="hdm-faq">
 <h2>Preguntas frecuentes</h2>
-<div class="hdm-faq-item"><h3>¿Qué equipamiento de seguridad es obligatorio en Chile para navegar en velero?</h3><p>Depende de la zona de navegación. Para navegación costera (hasta 12 mn de la costa) se exige como mínimo: chalecos salvavidas para cada tripulante, aro salvavidas con rabiza, bengalas de mano (mínimo 2), bengalas paracaídas (mínimo 2), extintor marino, bomba de achique, ancla con cadena y orinque, equipo de fondeo, linterna estanca y bocina de niebla. Para zonas oceánicas (más de 12 mn) se agregan: balsa salvavidas homologada, EPIRB clase 1 (activación automática), SART o AIS-SART, radio VHF con DSC y equipo adicional. Directemar puede solicitar inspección antes de emitir el Zarpe para travesías extensas.</p></div>
-<div class="hdm-faq-item"><h3>¿Cuántos chalecos salvavidas necesito en mi embarcación en Chile?</h3><p>Directemar exige un chaleco salvavidas por cada persona a bordo, más un 10% adicional como reserva (con un mínimo de 1 chaleco extra en embarcaciones con menos de 10 personas). Los chalecos deben ser de tipo homologado para uso marino — no valen los chalecos de kayak o deportivos no certificados. Para navegación oceánica se recomienda chaleco con arnés integrado y sistema de activación automática (tipo 150N o 275N).</p></div>
-<div class="hdm-faq-item"><h3>¿Es obligatorio llevar EPIRB en Chile?</h3><p>El EPIRB es obligatorio para navegación oceánica (más de 12 millas de la costa) y para obtener el Zarpe en rutas extensas. Para navegación costera restringida no es obligatorio por reglamento, pero es altamente recomendado. Directemar exige que los EPIRB estén registrados con los datos del barco y el propietario en el sistema de MRCC Chile. Un EPIRB sin registrar no sirve de nada en una emergencia — el registro es gratuito y tarda menos de una hora.</p></div>
-<div class="hdm-faq-item"><h3>¿Qué bengalas necesito llevar en mi velero en Chile?</h3><p>Para zona costera: mínimo 2 bengalas de mano (tipo I — rojo intenso) y 2 bengalas paracaídas. Para zona oceánica: mínimo 4 bengalas de mano y 4 paracaídas. Las bengalas tienen fecha de vencimiento (generalmente 3 años desde fabricación) — las bengalas vencidas no cumplen el requisito aunque funcionen. Un kit de señales completo para offshore suele incluir además espejo de señales y tinte naranja para mar.</p></div>
+<div class="hdm-faq-item"><h3>¿Qué equipamiento de seguridad es obligatorio en Chile para navegar en velero?</h3><p>Depende de la clasificación de la embarcación (Circular A-41/014 de Directemar): Bahía, Costera 12 MN, Costera 60 MN o Alta mar. En Costera 12 MN se exige como mínimo: un chaleco por persona, aro con luz de autoencendido, 2 bengalas de mano y 2 con paracaídas, extintor, bomba de achique manual, maniobra de fondeo, linterna estanca, bocina de niebla, botiquín, VHF con LLSD y GPS. Costera 60 MN y Alta mar agregan balsa salvavidas y EPIRB (en Costera 12 MN son recomendables), y Alta mar suma además SART y AIS. Confirma siempre el detalle con tu Capitanía de Puerto.</p></div>
+<div class="hdm-faq-item"><h3>¿Cuántos chalecos salvavidas necesito en mi embarcación en Chile?</h3><p>Un chaleco por cada persona a bordo (la cantidad debe ser igual o superior al total de la tripulación; se recomienda llevar uno extra). Deben ser de tallas ajustables a toda la tripulación, estar autorizados por la Autoridad Marítima o certificados ISO 12402 (150 N en Costera y Alta mar, 100 N en Bahía) e incorporar silbato. No valen los chalecos de kayak o deportivos sin certificación marina.</p></div>
+<div class="hdm-faq-item"><h3>¿Es obligatorio llevar EPIRB en Chile?</h3><p>Es obligatorio en las embarcaciones clasificadas Costera 60 MN y Alta mar; en Costera 12 MN es recomendable y en Bahía no se exige. Las embarcaciones costeras pueden reemplazarlo por un localizador GPS satelital tipo SPOT. En cualquier caso, el equipo debe estar registrado con los datos de la embarcación y su propietario ante la Autoridad Marítima: una baliza sin registrar dificulta el rescate.</p></div>
+<div class="hdm-faq-item"><h3>¿Qué bengalas necesito llevar en mi velero en Chile?</h3><p>En Costera 12 MN y Costera 60 MN: mínimo 2 bengalas de mano rojas y 2 bengalas con paracaídas. En Alta mar: 4 y 4. Además, 2 señales fumígenas flotantes naranja en Costera 60 MN y 4 en Alta mar. Todas deben tener su fecha de expiración vigente: una bengala vencida no cumple el requisito aunque funcione.</p></div>
 </section>
 <aside class="hdm-author">
   <a href="/sobre-mi.html" aria-label="Sobre el Capitán Rodrigo Troncoso"><picture><source srcset="/rodrigo-avatar.webp" type="image/webp"><img src="/rodrigo-avatar.jpg" alt="" width="72" height="72" loading="lazy"></picture></a>
@@ -545,7 +531,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <footer>
-  <p>&copy; 2025–2026 Hijo del Mar · Capitán Rodrigo Troncoso · <span data-footer-nav><a href="guias.html">Guías</a> · <a href="faq.html">Preguntas frecuentes</a> · <a href="como-funciona.html">Cómo funciona</a> · <a href="precios.html">Precios</a> ·</span> <a href="politica-cookies.html">Política de cookies</a></p>
+  <p>&copy; 2026–2027 Hijo del Mar · Capitán Rodrigo Troncoso · <span data-footer-nav><a href="guias.html">Guías</a> · <a href="faq.html">Preguntas frecuentes</a> · <a href="como-funciona.html">Cómo funciona</a> · <a href="precios.html">Precios</a> ·</span> <a href="politica-cookies.html">Política de cookies</a></p>
 <div class="hdm-foot">Base en Horcón, Puchuncaví, Región de Valparaíso, Chile.<br>Sígueme: <a href="https://www.instagram.com/caphijodelmar/" target="_blank" rel="noopener me">Instagram</a> · <a href="https://www.tiktok.com/@caphijodelmar" target="_blank" rel="noopener me">TikTok</a> · <a href="https://www.youtube.com/@caphijodelmar" target="_blank" rel="noopener me">YouTube</a></div>
 </footer>
 
