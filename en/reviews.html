@@ -311,7 +311,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="consent"><input type="checkbox" id="rv_ok" name="autoriza_publicar" value="si" required><label for="rv_ok" style="text-transform:none;letter-spacing:0;font-size:14px;margin:0;">I authorise Hijo del Mar to publish my review on this site with my name and city.</label></div>
     <p id="rvMsg" class="marina-note" style="display:none;color:#b55241;"></p>
     <button type="submit" class="review-btn" id="rvBtn">Send review</button>
-    <a href="#" class="review-btn" id="rvWa" style="background:transparent;border:1px solid #856527;color:#856527;margin-left:8px;" target="_blank" rel="noopener">I prefer to send it by WhatsApp</a>
+    <a href="https://wa.me/56923956367?text=Hi%20Captain%2C%20I%27d%20like%20to%20leave%20a%20review" class="review-btn" id="rvWa" style="background:transparent;border:1px solid #856527;color:#856527;margin-left:8px;" target="_blank" rel="noopener">I prefer to send it by WhatsApp</a>
   </form>
   <div class="review-ok" id="rvOk">Thank you. I received your review and will read it before publishing it.</div>
 
@@ -325,8 +325,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function msg(t){m.textContent=t;m.style.display=t?'block':'none';}
   function valid(){return f.name.value.trim()&&f.resena.value.trim()&&f.autoriza_publicar.checked;}
   wa.addEventListener('click',function(e){
-    if(!valid()){e.preventDefault();msg("Please fill in your name and review, and tick the authorisation.");return;}
-    var t="Hello, I would like to leave a review about my experience with Hijo del Mar:"+'\n'+f.valoracion.value+'/5\n'+f.resena.value.trim()+'\n— '+f.name.value.trim()+(f.ciudad_o_actividad.value.trim()?', '+f.ciudad_o_actividad.value.trim():'');
+    if(!valid()){return;}
+    var t="Hi Captain, I'd like to leave a review about my experience with Hijo del Mar:"+'\n'+f.valoracion.value+'/5\n'+f.resena.value.trim()+'\n— '+f.name.value.trim()+(f.ciudad_o_actividad.value.trim()?', '+f.ciudad_o_actividad.value.trim():'');
     wa.href='https://wa.me/56923956367?text='+encodeURIComponent(t);
   });
   f.addEventListener('submit',function(e){
