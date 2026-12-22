@@ -11,7 +11,6 @@ Redes: Instagram, TikTok y YouTube @caphijodelmar
 - [Electrónica náutica](https://www.hijodelmar.cl/asesoria-electronica.html)
 - [Supervivencia en el mar](https://www.hijodelmar.cl/asesoria-supervivencia.html)
 - [Compra de embarcaciones usadas](https://www.hijodelmar.cl/asesoria-compra-embarcacion.html)
-- [Survey de embarcación](https://www.hijodelmar.cl/survey-embarcacion.html)
 - [Precios](https://www.hijodelmar.cl/precios.html)
 - [Preguntas frecuentes](https://www.hijodelmar.cl/faq.html)
 
@@ -39,7 +38,6 @@ Redes: Instagram, TikTok y YouTube @caphijodelmar
 - [¿Qué es un SART y Cómo Guía a los Rescatistas Hacia Ti?](https://www.hijodelmar.cl/guia-sart-respondedor-radar.html): Qué es un SART y cómo muestra 12 puntos en el radar de buques cercanos para guiar el rescate. ([EN](https://www.hijodelmar.cl/en/guia-sart-respondedor-radar.html))
 - [Secado de Casco por Vacío: Lo que el Survey No Siempre Te Dice](https://www.hijodelmar.cl/guia-secado-casco-vacio-osmosis.html): Detectar osmosis, interpretar el survey y decidir si conviene el secado de casco al vacío. ([EN](https://www.hijodelmar.cl/en/guia-secado-casco-vacio-osmosis.html))
 - [Seguro de Embarcación en Chile: Guía Práctica](https://www.hijodelmar.cl/guia-seguro-embarcacion-chile.html): Tipos de cobertura, aseguradoras, qué cubre y qué no el seguro de una embarcación en Chile. ([EN](https://www.hijodelmar.cl/en/guia-boat-insurance-chile.html))
-- [Survey Náutico: Qué Es y Cuándo Lo Necesitas](https://www.hijodelmar.cl/guia-survey-nautico.html): Qué es un survey náutico, cuándo lo necesitas y en qué se diferencia de una asesoría de compra. ([EN](https://www.hijodelmar.cl/en/guia-survey-nautico.html))
 - [Velero vs Lancha:¿Cuál Comprar en Chile?](https://www.hijodelmar.cl/guia-velero-vs-lancha.html): Diferencias reales entre velero y lancha y cuál conviene comprar en Chile. ([EN](https://www.hijodelmar.cl/en/guia-velero-vs-lancha.html))
 - [Radio VHF Marino: Guía Completa para Navegantes](https://www.hijodelmar.cl/guia-vhf-marino.html): Cómo usar el VHF: canal 16, llamadas MAYDAY, sistema DSC y requisitos legales. ([EN](https://www.hijodelmar.cl/en/guia-vhf-marine-radio.html))
 - [Zarpe en Chile: Qué Exige la Norma para Embarcaciones Deportivas](https://www.hijodelmar.cl/guia-zarpe-chile.html): Qué exigen el Reglamento y la Circular A-41/013 para el zarpe y cómo funciona el zarpe en línea. ([EN](https://www.hijodelmar.cl/en/guia-zarpe-sailing-chile.html))
