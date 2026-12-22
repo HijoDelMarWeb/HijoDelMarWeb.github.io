@@ -55,7 +55,8 @@
     'guia-carta-nautica-shoa-chile.html': 'en/guia-nautical-charts-shoa-chile.html',
     'guia-como-empezar-navegar-velero-chile.html': 'en/guia-how-to-start-sailing-chile.html',
     'resenas.html': 'en/reviews.html',
-    'privacidad.html': 'en/privacy.html'
+    'privacidad.html': 'en/privacy.html',
+    'test-licencia.html': 'en/license-quiz.html'
   };
 
   /* Build reverse map EN → ES */
