@@ -127,6 +127,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .form-submit { width: 100%; background: #c4a264; color: #142c42; font-family: 'Nunito Sans', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 14px; border: none; border-radius: 3px; cursor: pointer; transition: background 0.2s, transform 0.1s; margin-top: 0.5rem; }
   .form-submit:hover { background: #d4b274; transform: translateY(-1px); }
   .form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+  .form-priv { display:flex; align-items:flex-start; gap:8px; font-size:13px; color:#33475a; line-height:1.5; margin:0.4rem 0 1rem; }
+  .form-priv input { margin-top:3px; flex-shrink:0; }
+  .form-priv a { color:#856527; }
   .form-note { font-size: 11px; color: #4a6080; margin-top: 0.75rem; text-align: center; line-height: 1.6; }
 
   /* SUCCESS STATE */
@@ -285,7 +288,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- FORM SECTION -->
   <div class="form-section" id="formulario">
     <h2 class="contact-form-title">Prefer to write here?</h2>
-    <p class="contact-form-sub">Fill in the form and I'll get back to you personally within 24 business hours.</p>
+    <p class="contact-form-sub">Fill in the form and I'll get back to you personally within 48 hours.</p>
 
   <div class="contact-form-wrap">
 
@@ -293,6 +296,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <form id="contactForm" action="https://formspree.io/f/xojodrvy" method="POST">
       <input type="hidden" name="_language" value="en">
       <input type="hidden" name="_subject" value="New enquiry from hijodelmar.cl/en">
+      <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;" aria-hidden="true"><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
 
       <div class="form-row">
         <div class="form-group">
@@ -307,22 +311,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="form-row">
         <div class="form-group">
+          <label class="form-label" for="pais">Country *</label>
+          <input class="form-input" type="text" id="pais" name="pais" required placeholder="Chile" autocomplete="country-name" maxlength="80">
+        </div>
+        <div class="form-group">
           <label class="form-label" for="telefono">Phone / WhatsApp <span class="form-optional">(optional)</span></label>
           <input class="form-input" type="tel" id="telefono" name="telefono" placeholder="+1 ..." autocomplete="tel">
         </div>
-        <div class="form-group">
-          <label class="form-label" for="tipo">Type of advisory *</label>
-          <select class="form-select" id="tipo" name="tipo_asesoria" required>
-            <option value="" disabled selected>Select an option</option>
-            <option value="Navigation Planning">Navigation Planning</option>
-            <option value="Safety Equipment">Safety Equipment</option>
-            <option value="Electronic Aids">Electronic Aids</option>
-            <option value="Survival at Sea">Survival at Sea</option>
-            <option value="Used Vessel Purchase">Used Vessel Purchase</option>
-            <option value="Vessel Survey">Vessel Survey</option>
-            <option value="Other">Other / Not sure yet</option>
-          </select>
-        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="tipo">Type of advisory *</label>
+        <select class="form-select" id="tipo" name="tipo_asesoria" required>
+          <option value="" disabled selected>Select an option</option>
+          <option value="Navigation Planning">Navigation Planning</option>
+          <option value="Safety Equipment">Safety Equipment</option>
+          <option value="Electronic Aids">Electronic Aids</option>
+          <option value="Survival at Sea">Survival at Sea</option>
+          <option value="Used Vessel Purchase">Used Vessel Purchase</option>
+          <option value="Vessel Survey">Vessel Survey</option>
+          <option value="Other">Other / Not sure yet</option>
+        </select>
       </div>
 
       <div class="form-group">
@@ -330,15 +339,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <textarea class="form-textarea" id="mensaje" name="mensaje" required placeholder="Tell me about your situation, planned route, type of vessel, specific questions…"></textarea>
       </div>
 
-      <button class="form-submit" type="submit" id="submitBtn">Send message →</button>
-      <p class="form-note">I reply within 24 business hours. Your information is confidential.</p>
+      <label class="form-priv"><input type="checkbox" name="acepta_privacidad" value="si" required><span>I accept the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a>. *</span></label>
+      <button class="form-submit" type="submit" id="submitBtn">Send inquiry →</button>
+      <p class="form-note">I reply within 48 hours. Your data is used only to reply to you (<a href="privacy.html">privacy policy</a>).</p>
     </form>
 
     <div class="form-success" id="formSuccess">
       <i class="ti ti-circle-check"></i>
       <div class="form-success-title">Message received</div>
-<p style="font-size:11px; color:#3d5468; text-align:center; margin-top:0.75rem;">Your data is used only to respond to you. It is not shared with third parties or used for commercial purposes.</p>
-      <p class="form-success-text">Thank you for writing to me. I'll get back to you personally within 24 business hours.<br><br>— Captain Rodrigo Troncoso</p>
+      <p class="form-success-text">Thanks, I'll reply within 48 hours.<br><br>— Captain Rodrigo Troncoso</p>
     </div>
   </div><!-- /contact-form-wrap -->
   </div><!-- /form-section -->
@@ -379,12 +388,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         }
       } else {
         btn.disabled = false;
-        btn.textContent = 'Send message →';
+        btn.textContent = 'Send inquiry →';
         alert('There was an error sending. Please write directly to contacto@hijodelmar.cl');
       }
     }).catch(function() {
       btn.disabled = false;
-      btn.textContent = 'Send message →';
+      btn.textContent = 'Send inquiry →';
       alert('Connection error. Please write directly to contacto@hijodelmar.cl');
     });
   });

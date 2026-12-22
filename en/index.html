@@ -241,6 +241,32 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .capitan-line { width: 40px; height: 1px; background: rgba(196,162,100,0.5); margin: 0 0 2rem; }
   @media (max-width: 768px) { .capitan-inner { grid-template-columns: 1fr; gap: 2rem; } .capitan-photo-wrap { max-width: 240px; margin: 0 auto; } }
 
+  /* MI TRABAJO EN EL MAR (videos y ballenas) */
+  .vid-grid { display: grid; grid-template-columns: 1fr 1.6fr; grid-template-rows: auto auto; gap: 16px; max-width: 920px; margin: 1.75rem auto 0; }
+  .vid-card { position: relative; background: #142c42; border-radius: 6px; overflow: hidden; border: 1px solid rgba(196,162,100,0.25); }
+  .vid-card.v { grid-row: 1 / span 2; grid-column: 1; min-height: 0; }
+  .vid-card.h { aspect-ratio: 16 / 9; grid-column: 2; }
+  .vid-card button.vid-play { all: unset; cursor: pointer; display: block; width: 100%; height: 100%; position: relative; }
+  .vid-card img, .vid-card video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .vid-card .vid-icon { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; background: rgba(20,44,66,0.72); border: 2px solid #c4a264; display: flex; align-items: center; justify-content: center; transition: transform 0.2s, background 0.2s; }
+  .vid-card button.vid-play:hover .vid-icon, .vid-card button.vid-play:focus-visible .vid-icon { transform: scale(1.1); background: rgba(20,44,66,0.9); }
+  .vid-card button.vid-play:focus-visible { outline: 3px solid #c4a264; outline-offset: -3px; }
+  .vid-icon svg { width: 26px; height: 26px; fill: #c4a264; margin-left: 4px; }
+  .vid-line { text-align: center; max-width: 720px; margin: 1.5rem auto 0; font-size: 15px; color: #5c7086; line-height: 1.7; }
+  .vid-cta { text-align: center; margin-top: 1.25rem; }
+  .whale-wrap { max-width: 920px; margin: 2.5rem auto 0; }
+  .whale-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.5fr; gap: 12px; align-items: stretch; }
+  .whale-grid img { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; border: 1px solid rgba(196,162,100,0.25); display: block; aspect-ratio: 3 / 4; }
+  .whale-cap { text-align: center; font-size: 13px; color: #5c7086; margin-top: 0.7rem; }
+  @media (max-width: 700px) {
+    .vid-grid { grid-template-columns: 1fr; grid-template-rows: none; }
+    .vid-card.v { grid-row: auto; grid-column: 1; width: 62%; aspect-ratio: 9 / 16; margin: 0 auto; }
+    .vid-card.h { grid-column: 1; }
+    .whale-grid { grid-template-columns: 1fr 1fr; }
+    .whale-grid img:first-child { grid-column: 1 / -1; aspect-ratio: 3 / 2; }
+    .whale-grid img { aspect-ratio: 3 / 4; }
+  }
+
   /* LISTA DE ESPERA */
   .wl-box { margin: 1.5rem 0; padding: 1.75rem 2rem; border: 1px solid rgba(196,162,100,0.2); border-radius: 4px; background: rgba(196,162,100,0.04); }
   .wl-head { text-align: center; }
@@ -252,6 +278,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .wl-int { border: 0; margin: 1rem 0 0; padding: 0; }
   .wl-int legend { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #856527; margin-bottom: 0.4rem; }
   .wl-int label { display: inline-flex; align-items: center; gap: 6px; margin: 0 16px 6px 0; font-size: 14px; color: #33475a; }
+  .wl-form select, .wl-form textarea { width: 100%; padding: 11px 12px; font: inherit; font-size: 15px; color: #33475a; background: #fff; border: 1px solid rgba(196,162,100,0.35); border-radius: 3px; }
+  .wl-form textarea { min-height: 110px; resize: vertical; }
+  .wl-form select:focus, .wl-form textarea:focus { outline: 2px solid #c4a264; outline-offset: 1px; }
+  .qf-box { max-width: 620px; margin: 2.25rem auto 0; padding: 1.5rem 1.75rem; border: 1px solid rgba(196,162,100,0.25); border-radius: 4px; background: #faf7f0; text-align: left; }
+  .qf-title { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: #142c42; text-align: center; margin-bottom: 0.2rem; }
+  @media (max-width: 600px) { .qf-box { padding: 1.25rem 1rem; } }
   .wl-ok { display: flex; align-items: flex-start; gap: 8px; margin: 1rem 0 0; font-size: 13px; color: #33475a; line-height: 1.5; }
   .wl-ok input { margin-top: 3px; flex-shrink: 0; }
   .wl-btn { margin-top: 1.1rem; width: 100%; }
@@ -553,6 +585,60 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <div class="sep"></div>
+
+<section class="sec" id="mi-trabajo-en-el-mar">
+  <div class="sec-tag" style="text-align:center;">Real navigation</div>
+  <h2 class="sec-h" style="text-align:center;">My work at sea</h2>
+  <div class="vid-grid">
+    <div class="vid-card v" data-video="/videos/mi-trabajo-1.mp4">
+      <button type="button" class="vid-play" aria-label="Play video: on the deck of a wellboat">
+        <img src="/videos/mi-trabajo-1.webp" width="540" height="960" alt="Rodrigo Troncoso on the deck of a wellboat with a fjord behind him" loading="lazy">
+        <span class="vid-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+      </button>
+    </div>
+    <div class="vid-card h" data-video="/videos/mi-trabajo-2.mp4">
+      <button type="button" class="vid-play" aria-label="Play video: sailing in bad weather">
+        <img src="/videos/mi-trabajo-2.webp" width="854" height="480" alt="A vessel sailing in bad weather with waves breaking over the bow" loading="lazy">
+        <span class="vid-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+      </button>
+    </div>
+    <div class="vid-card h" data-video="/videos/mi-trabajo-3.mp4">
+      <button type="button" class="vid-play" aria-label="Play video: sailing through a fjord">
+        <img src="/videos/mi-trabajo-3.webp" width="854" height="480" alt="A fjord with forested islands seen from the bow of the vessel" loading="lazy">
+        <span class="vid-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+      </button>
+    </div>
+  </div>
+  <p class="vid-line">Part of my 30+ years at sea: working aboard wellboats in the channels of southern Chile.</p>
+  <p class="vid-cta"><a class="btn-gold" href="https://www.tiktok.com/@caphijodelmar" target="_blank" rel="noopener me">See more on TikTok</a></p>
+  <div class="whale-wrap">
+    <div class="whale-grid">
+      <img src="/img/ballena-1.webp" width="1200" height="807" alt="A whale blowing in a channel in southern Chile, with forest behind" loading="lazy">
+      <img src="/img/ballena-2.webp" width="870" height="1200" alt="A whale blowing off a coast with houses in southern Chile" loading="lazy">
+      <img src="/img/ballena-3.webp" width="1200" height="800" alt="A whale fin rising out of the water" loading="lazy">
+    </div>
+    <p class="whale-cap">Whales I photographed on these voyages through the channels of southern Chile.</p>
+  </div>
+  <script>
+  (function(){
+    document.querySelectorAll('.vid-card').forEach(function(c){
+      var b=c.querySelector('button.vid-play'); if(!b) return;
+      b.addEventListener('click', function(){
+        var v=document.createElement('video');
+        v.src=c.getAttribute('data-video'); v.controls=true; v.autoplay=true; v.playsInline=true; v.setAttribute('playsinline',''); v.preload='auto';
+        v.setAttribute('aria-label', b.getAttribute('aria-label'));
+        c.replaceChild(v, b);
+        var p=v.play(); if(p&&p.catch) p.catch(function(){});
+      });
+    });
+  })();
+  </script>
+</section>
+
+<div class="sep"></div>
+
+
+
 
 <section class="sec" style="padding-left: 3rem; padding-right: 3rem;">
   <div class="sec-tag" data-aos="fade-up">About me</div>
@@ -861,6 +947,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="contact-sub">I'm the captain, the advisor and the one who answers. No intermediaries or bots.</p>
   <p class="hdm-loc" style="font-size:13px;color:#5c7086;margin:-.9rem auto 1.5rem;">Based in Horcón, Puchuncaví, Valparaíso Region, Chile.</p>
   <a href="contact.html" class="btn-contacto">Contact me →</a>
+  <div class="qf-box" id="consulta">
+    <div class="qf-title">Or send your inquiry here</div>
+    <form class="wl-form" id="quickForm" action="https://formspree.io/f/xojodrvy" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New enquiry from hijodelmar.cl/en (home)">
+      <input type="hidden" name="_language" value="en">
+      <input type="hidden" name="formulario" value="Inquiry from home page">
+      <div class="wl-hp" aria-hidden="true"><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <div class="wl-row">
+        <div><label class="wl-l" for="qf_name">Name</label><input type="text" id="qf_name" name="nombre" maxlength="80" required autocomplete="name"></div>
+        <div><label class="wl-l" for="qf_email">Email</label><input type="email" id="qf_email" name="email" maxlength="120" required autocomplete="email"></div>
+      </div>
+      <div class="wl-row">
+        <div><label class="wl-l" for="qf_country">Country</label><input type="text" id="qf_country" name="pais" maxlength="80" required autocomplete="country-name"></div>
+        <div><label class="wl-l" for="qf_tipo">Type of advisory</label><select id="qf_tipo" name="tipo_asesoria" required><option value="" disabled selected>Select an option</option>['Navigation Planning', 'Safety Equipment', 'Electronic Aids', 'Survival at Sea', 'Used Vessel Purchase', 'Vessel Survey']<option value="Other">Other / Not sure yet</option></select></div>
+      </div>
+      <label class="wl-l" for="qf_msg">Message</label><textarea id="qf_msg" name="mensaje" maxlength="2000" required></textarea>
+      <label class="wl-ok"><input type="checkbox" id="qf_priv" name="acepta_privacidad" value="si" required><span>I accept the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+      <p class="wl-msg" id="qfMsg" role="alert"></p>
+      <button type="submit" class="btn-gold wl-btn" id="qfBtn">Send inquiry</button>
+    </form>
+    <div class="wl-done" id="qfDone" role="status"><strong>Thanks, I'll reply within 48 hours.</strong></div>
+  </div>
+  <script>
+  (function(){
+    var f=document.getElementById('quickForm'); if(!f) return;
+    var b=document.getElementById('qfBtn'), m=document.getElementById('qfMsg'), d=document.getElementById('qfDone');
+    function msg(t){ m.textContent=t; m.style.display=t?'block':'none'; }
+    f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var ok=f.nombre.value.trim() && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim()) && f.pais.value.trim() && f.tipo_asesoria.value && f.mensaje.value.trim() && f.acepta_privacidad.checked;
+      if(!ok){ msg("Please fill in every field, use a valid email and accept the privacy policy."); return; }
+      msg(''); b.disabled=true; b.textContent="Sending…";
+      fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
+        if(r.ok){ f.style.display='none'; d.style.display='block'; if(typeof gtag==='function'){ gtag('event','form_submit',{event_category:'contacto',event_label:'formulario_portada'}); } }
+        else { b.disabled=false; b.textContent="Send inquiry"; msg("It could not be sent. Write to me at contacto@hijodelmar.cl or on WhatsApp."); }
+      }).catch(function(){ b.disabled=false; b.textContent="Send inquiry"; msg("It could not be sent. Write to me at contacto@hijodelmar.cl or on WhatsApp."); });
+    });
+  })();
+  </script>
+
 </section>
 
 </main>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Contacto · Asesoría Náutica Chile · Hijo del Mar</title>
-<meta name="description" content="Contáctame para una asesoría náutica personalizada. Navegación, seguridad, compra de embarcaciones — online y presencial en Chile. Respondo en menos de 24 horas hábiles.">
+<meta name="description" content="Contáctame para una asesoría náutica personalizada. Navegación, seguridad, compra de embarcaciones — online y presencial en Chile. Respondo en menos de 48 horas.">
 <meta name="author" content="Rodrigo Troncoso Peirano">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.hijodelmar.cl/contacto.html">
@@ -127,6 +127,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .form-submit { width: 100%; background: #c4a264; color: #142c42; font-family: 'Nunito Sans', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 14px; border: none; border-radius: 3px; cursor: pointer; transition: background 0.2s, transform 0.1s; margin-top: 0.5rem; }
   .form-submit:hover { background: #d4b274; transform: translateY(-1px); }
   .form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+  .form-priv { display:flex; align-items:flex-start; gap:8px; font-size:13px; color:#33475a; line-height:1.5; margin:0.4rem 0 1rem; }
+  .form-priv input { margin-top:3px; flex-shrink:0; }
+  .form-priv a { color:#856527; }
   .form-note { font-size: 11px; color: #4a6080; margin-top: 0.75rem; text-align: center; line-height: 1.6; }
 
   /* SUCCESS STATE */
@@ -279,7 +282,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- FORMULARIO -->
   <div class="form-section" id="formulario">
     <h2 class="contact-form-title">¿Prefieres escribirme por aquí?</h2>
-    <p class="contact-form-sub">Completa el formulario y te respondo personalmente en menos de 24 horas hábiles.</p>
+    <p class="contact-form-sub">Completa el formulario y te respondo personalmente en menos de 48 horas.</p>
 
   <!-- FORM (cierre del div contact-form-wrap va abajo) -->
   <div class="contact-form-wrap">
@@ -288,6 +291,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <form id="contactForm" action="https://formspree.io/f/xojodrvy" method="POST">
       <input type="hidden" name="_language" value="es">
       <input type="hidden" name="_subject" value="Nueva consulta desde hijodelmar.cl">
+      <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;" aria-hidden="true"><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
 
       <div class="form-row">
         <div class="form-group">
@@ -302,22 +306,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="form-row">
         <div class="form-group">
+          <label class="form-label" for="pais">País *</label>
+          <input class="form-input" type="text" id="pais" name="pais" required placeholder="Chile" autocomplete="country-name" maxlength="80">
+        </div>
+        <div class="form-group">
           <label class="form-label" for="telefono">Teléfono / WhatsApp <span class="form-optional">(opcional)</span></label>
           <input class="form-input" type="tel" id="telefono" name="telefono" placeholder="+56 9 ..." autocomplete="tel">
         </div>
-        <div class="form-group">
-          <label class="form-label" for="tipo">Tipo de asesoría *</label>
-          <select class="form-select" id="tipo" name="tipo_asesoria" required>
-            <option value="" disabled selected>Selecciona una opción</option>
-            <option value="Planificación de Navegación">Planificación de Navegación</option>
-            <option value="Equipos de Seguridad">Equipos de Seguridad</option>
-            <option value="Ayudas Electrónicas">Ayudas Electrónicas</option>
-            <option value="Supervivencia en el Mar">Supervivencia en el Mar</option>
-            <option value="Compra de embarcaciones usadas">Compra de embarcaciones usadas</option>
-            <option value="Survey de Embarcación">Survey de Embarcación</option>
-            <option value="Otro">Otro / No sé aún</option>
-          </select>
-        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="tipo">Tipo de asesoría *</label>
+        <select class="form-select" id="tipo" name="tipo_asesoria" required>
+          <option value="" disabled selected>Selecciona una opción</option>
+          <option value="Planificación de Navegación">Planificación de Navegación</option>
+          <option value="Equipos de Seguridad">Equipos de Seguridad</option>
+          <option value="Ayudas Electrónicas">Ayudas Electrónicas</option>
+          <option value="Supervivencia en el Mar">Supervivencia en el Mar</option>
+          <option value="Compra de embarcaciones usadas">Compra de embarcaciones usadas</option>
+          <option value="Survey de Embarcación">Survey de Embarcación</option>
+          <option value="Otro">Otro / No sé aún</option>
+        </select>
       </div>
 
       <div class="form-group">
@@ -325,15 +334,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <textarea class="form-textarea" id="mensaje" name="mensaje" required placeholder="Cuéntame tu situación, ruta planeada, tipo de embarcación, dudas concretas…"></textarea>
       </div>
 
-      <button class="form-submit" type="submit" id="submitBtn">Enviar mensaje →</button>
-      <p class="form-note">Respondo en menos de 24 horas hábiles. Tu información es confidencial.</p>
+      <label class="form-priv"><input type="checkbox" name="acepta_privacidad" value="si" required><span>Acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>. *</span></label>
+      <button class="form-submit" type="submit" id="submitBtn">Enviar consulta →</button>
+      <p class="form-note">Respondo en menos de 48 horas. Tus datos se usan solo para responderte (<a href="privacidad.html">política de privacidad</a>).</p>
     </form>
 
     <div class="form-success" id="formSuccess">
       <i class="ti ti-circle-check"></i>
       <div class="form-success-title">Mensaje recibido</div>
-<p style="font-size:11px; color:#3d5468; text-align:center; margin-top:0.75rem;">Tus datos se usan únicamente para responderte. No se comparten con terceros ni se usan con fines comerciales.</p>
-      <p class="form-success-text">Gracias por escribirme. Te responderé personalmente en menos de 24 horas hábiles.<br><br>— Capitán Rodrigo Troncoso</p>
+      <p class="form-success-text">Gracias, te respondo en menos de 48 horas.<br><br>— Capitán Rodrigo Troncoso</p>
     </div>
   </div><!-- /contact-form-wrap -->
   </div><!-- /form-section -->
@@ -374,12 +383,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         }
       } else {
         btn.disabled = false;
-        btn.textContent = 'Enviar mensaje →';
+        btn.textContent = 'Enviar consulta →';
         alert('Hubo un error al enviar. Por favor escríbeme directamente a contacto@hijodelmar.cl');
       }
     }).catch(function() {
       btn.disabled = false;
-      btn.textContent = 'Enviar mensaje →';
+      btn.textContent = 'Enviar consulta →';
       alert('Error de conexión. Por favor escríbeme directamente a contacto@hijodelmar.cl');
     });
   });
