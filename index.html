@@ -401,6 +401,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .capitan-line { width: 40px; height: 1px; background: rgba(196,162,100,0.5); margin: 0 0 2rem; }
   @media (max-width: 768px) { .capitan-inner { grid-template-columns: 1fr; gap: 2rem; } .capitan-photo-wrap { max-width: 240px; margin: 0 auto; } }
 
+
+  /* LISTA DE ESPERA */
+  .wl-box { margin: 1.5rem 0; padding: 1.75rem 2rem; border: 1px solid rgba(196,162,100,0.2); border-radius: 4px; background: rgba(196,162,100,0.04); }
+  .wl-head { text-align: center; }
+  .wl-form { max-width: 560px; margin: 1.25rem auto 0; text-align: left; }
+  .wl-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .wl-form label.wl-l { display: block; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #856527; margin: 0.9rem 0 0.35rem; }
+  .wl-form input[type=text], .wl-form input[type=email] { width: 100%; padding: 11px 12px; font: inherit; font-size: 15px; color: #33475a; background: #fff; border: 1px solid rgba(196,162,100,0.35); border-radius: 3px; }
+  .wl-form input:focus { outline: 2px solid #c4a264; outline-offset: 1px; }
+  .wl-int { border: 0; margin: 1rem 0 0; padding: 0; }
+  .wl-int legend { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #856527; margin-bottom: 0.4rem; }
+  .wl-int label { display: inline-flex; align-items: center; gap: 6px; margin: 0 16px 6px 0; font-size: 14px; color: #33475a; }
+  .wl-ok { display: flex; align-items: flex-start; gap: 8px; margin: 1rem 0 0; font-size: 13px; color: #33475a; line-height: 1.5; }
+  .wl-ok input { margin-top: 3px; flex-shrink: 0; }
+  .wl-btn { margin-top: 1.1rem; width: 100%; }
+  .wl-note { text-align: center; font-size: 12px; color: #5c7086; margin: 0.75rem 0 0; }
+  .wl-msg { display: none; color: #b55241; font-size: 13px; margin-top: 0.8rem; }
+  .wl-done { display: none; text-align: center; padding: 1.5rem 0.5rem 0.5rem; }
+  .wl-done strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 24px; color: #142c42; margin-bottom: 0.4rem; }
+  .wl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  @media (max-width: 600px) { .wl-box { padding: 1.5rem 1.1rem; } .wl-row { grid-template-columns: 1fr; gap: 0; } }
+
   /* WHATSAPP FLOTANTE */
   .wa-fab { position: fixed; bottom: 28px; right: 28px; z-index: 997; width: 58px; height: 58px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 6px 24px rgba(37,211,102,0.38); transition: transform 0.22s, box-shadow 0.22s; }
   .wa-fab:hover { transform: scale(1.12); box-shadow: 0 10px 36px rgba(37,211,102,0.55); }
@@ -776,11 +798,51 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <p style="text-align:center;font-size:12px;color:#5c7086;margin:0.75rem 0 0;">Fotos de referencia. El velero Hijo del Mar llega en 2029.</p>
 
-  <div style="margin: 1.5rem 0; padding: 1.75rem 2rem; border: 1px solid rgba(196,162,100,0.2); border-radius: 4px; background: rgba(196,162,100,0.04); text-align: center;">
-    <div style="font-size:10px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color: #856527; margin-bottom:0.75rem;">Próximamente · Estimado 2029</div>
-    <p style="font-size:15px; color:#6b5d44; font-family:'Cormorant Garamond', serif; font-style:italic; margin:0 0 0.5rem;">Las tarifas se publicarán cuando el velero llegue a Chile.</p>
-    <p style="font-size:12px; color:#5c7086; margin:0;">Por ahora, regístrate en Instagram para seguir el proceso de adquisición y ser el primero en saber cuándo abre la agenda.</p>
+  <div class="wl-box" id="lista-espera">
+    <div class="wl-head">
+      <div style="font-size:10px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color: #856527; margin-bottom:0.75rem;">Próximamente · Estimado 2029</div>
+      <p style="font-size:15px; color:#6b5d44; font-family:'Cormorant Garamond', serif; font-style:italic; margin:0 0 0.5rem;">Las tarifas se publicarán cuando el velero llegue a Chile.</p>
+      <p style="font-size:12px; color:#5c7086; margin:0;">Déjame tus datos y te aviso cuando abra la agenda. También puedes seguir el proceso de adquisición en <a href="https://www.instagram.com/caphijodelmar/" target="_blank" rel="noopener me" style="color:#856527;">Instagram</a>.</p>
+    </div>
+    <form class="wl-form" id="waitlistForm" action="https://formspree.io/f/xojodrvy" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="Lista de espera velero 2029">
+      <input type="hidden" name="_language" value="es">
+      <input type="hidden" name="formulario" value="Lista de espera velero 2029">
+      <div class="wl-hp" aria-hidden="true"><label>No llenar / Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <div class="wl-row">
+        <div><label class="wl-l" for="wl_name">Nombre</label><input type="text" id="wl_name" name="nombre" maxlength="80" required autocomplete="name"></div>
+        <div><label class="wl-l" for="wl_email">Correo</label><input type="email" id="wl_email" name="email" maxlength="120" required autocomplete="email"></div>
+      </div>
+      <label class="wl-l" for="wl_country">País</label><input type="text" id="wl_country" name="pais" maxlength="80" required autocomplete="country-name">
+      <fieldset class="wl-int"><legend>¿Qué te interesa? (opcional)</legend>
+        <label><input type="checkbox" name="interes" value="Travesía"> Travesía</label>
+        <label><input type="checkbox" name="interes" value="Clases"> Clases</label>
+        <label><input type="checkbox" name="interes" value="Charter"> Charter</label>
+      </fieldset>
+      <label class="wl-ok"><input type="checkbox" id="wl_priv" name="acepta_privacidad" value="si" required><span>Acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
+      <p class="wl-msg" id="wlMsg" role="alert"></p>
+      <button type="submit" class="btn-gold wl-btn" id="wlBtn">Quiero ser de los primeros</button>
+      <p class="wl-note">Te escribo solo cuando abra las reservas. Sin spam.</p>
+    </form>
+    <div class="wl-done" id="wlDone" role="status"><strong>Gracias, quedaste en la lista</strong>Te escribiré cuando abra las reservas.</div>
   </div>
+  <script>
+  (function(){
+    var f=document.getElementById('waitlistForm'); if(!f) return;
+    var b=document.getElementById('wlBtn'), m=document.getElementById('wlMsg'), d=document.getElementById('wlDone');
+    function msg(t){ m.textContent=t; m.style.display=t?'block':'none'; }
+    f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var ok=f.nombre.value.trim() && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim()) && f.pais.value.trim() && f.acepta_privacidad.checked;
+      if(!ok){ msg("Completa tu nombre, un correo válido y tu país, y acepta la política de privacidad."); return; }
+      msg(''); b.disabled=true; b.textContent="Enviando…";
+      fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
+        if(r.ok){ f.style.display='none'; d.style.display='block'; if(typeof gtag==='function'){ gtag('event','generate_lead',{method:'waitlist'}); } }
+        else { b.disabled=false; b.textContent="Quiero ser de los primeros"; msg("No se pudo enviar. Escríbeme a contacto@hijodelmar.cl o por WhatsApp."); }
+      }).catch(function(){ b.disabled=false; b.textContent="Quiero ser de los primeros"; msg("No se pudo enviar. Escríbeme a contacto@hijodelmar.cl o por WhatsApp."); });
+    });
+  })();
+  </script>
 </section>
 
 <div class="sep"></div>
@@ -869,7 +931,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </main>
 
 <footer>
-  Hijo del Mar · Rodrigo Troncoso Peirano · Chile · 2026–2027 · <span data-footer-nav><a href="guias.html" style="color:inherit;text-decoration:none;opacity:0.7;">Guías</a> · <a href="faq.html" style="color:inherit;text-decoration:none;opacity:0.7;">Preguntas frecuentes</a> · <a href="como-funciona.html" style="color:inherit;text-decoration:none;opacity:0.7;">Cómo funciona</a> · <a href="precios.html" style="color:inherit;text-decoration:none;opacity:0.7;">Precios</a> ·</span> <a href="politica-cookies.html" style="color:inherit;text-decoration:none;opacity:0.7;">Política de cookies</a>
+  Hijo del Mar · Rodrigo Troncoso Peirano · Chile · 2026–2027 · <span data-footer-nav><a href="guias.html" style="color:inherit;text-decoration:none;opacity:0.7;">Guías</a> · <a href="faq.html" style="color:inherit;text-decoration:none;opacity:0.7;">Preguntas frecuentes</a> · <a href="como-funciona.html" style="color:inherit;text-decoration:none;opacity:0.7;">Cómo funciona</a> · <a href="precios.html" style="color:inherit;text-decoration:none;opacity:0.7;">Precios</a> ·</span> <a href="politica-cookies.html" style="color:inherit;text-decoration:none;opacity:0.7;">Política de cookies</a> · <a class="hdm-priv" href="privacidad.html" style="color:inherit;text-decoration:none;opacity:0.7;">Política de privacidad</a>
 <div class="hdm-foot">Base en Horcón, Puchuncaví, Región de Valparaíso, Chile.<br>Sígueme: <a href="https://www.instagram.com/caphijodelmar/" target="_blank" rel="noopener me">Instagram</a> · <a href="https://www.tiktok.com/@caphijodelmar" target="_blank" rel="noopener me">TikTok</a> · <a href="https://www.youtube.com/@caphijodelmar" target="_blank" rel="noopener me">YouTube</a></div>
 </footer>
 
