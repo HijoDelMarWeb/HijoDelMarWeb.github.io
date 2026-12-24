@@ -450,7 +450,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .wl-msg { display: none; color: #b55241; font-size: 13px; margin-top: 0.8rem; }
   .wl-done { display: none; text-align: center; padding: 1.5rem 0.5rem 0.5rem; }
   .wl-done strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 24px; color: #142c42; margin-bottom: 0.4rem; }
-  .wl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .wl-hp { position: absolute !important; left: -9999px !important; top: auto !important; width: 1px !important; height: 1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; opacity: 0 !important; pointer-events: none !important; }
   @media (max-width: 600px) { .wl-box { padding: 1.5rem 1.1rem; } .wl-row { grid-template-columns: 1fr; gap: 0; } }
 
   /* WHATSAPP FLOTANTE */
@@ -574,7 +574,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="band">
   <div class="band-item" data-aos="fade-up" data-aos-delay="0"><div class="band-num" data-count="30" data-suffix="+">30+</div><div class="band-lbl">Años en el mar</div></div>
   <div class="band-item" data-aos="fade-up" data-aos-delay="100"><div class="band-num" data-count="13" data-suffix="">13</div><div class="band-lbl">Países operados</div></div>
-  <div class="band-item" data-aos="fade-up" data-aos-delay="200"><div class="band-num" data-count="6" data-suffix="">6</div><div class="band-lbl">Asesorías disponibles</div></div>
+  <div class="band-item" data-aos="fade-up" data-aos-delay="200"><div class="band-num" data-count="5" data-suffix="">5</div><div class="band-lbl">Asesorías disponibles</div></div>
   <div class="band-item" data-aos="fade-up" data-aos-delay="300"><div class="band-num" data-count="15" data-suffix="+">15+</div><div class="band-lbl">Años DP <span style="display:block;font-size:0.72em;opacity:.8;">(posicionamiento dinámico)</span></div></div>
 </div>
 
@@ -884,16 +884,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <input type="hidden" name="_subject" value="Lista de espera velero 2029">
       <input type="hidden" name="_language" value="es">
       <input type="hidden" name="formulario" value="Lista de espera velero 2029">
-      <div class="wl-hp" aria-hidden="true"><label>No llenar / Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <div class="wl-hp" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
       <div class="wl-row">
         <div><label class="wl-l" for="wl_name">Nombre</label><input type="text" id="wl_name" name="nombre" maxlength="80" required autocomplete="name"></div>
         <div><label class="wl-l" for="wl_email">Correo</label><input type="email" id="wl_email" name="email" maxlength="120" required autocomplete="email"></div>
       </div>
       <label class="wl-l" for="wl_country">País</label><input type="text" id="wl_country" name="pais" maxlength="80" required autocomplete="country-name">
       <fieldset class="wl-int"><legend>¿Qué te interesa? (opcional)</legend>
-        <label><input type="checkbox" name="interes" value="Travesía"> Travesía</label>
-        <label><input type="checkbox" name="interes" value="Clases"> Clases</label>
-        <label><input type="checkbox" name="interes" value="Charter"> Charter</label>
+        <label for="wl_i1"><input type="checkbox" id="wl_i1" name="interes" value="Travesía"> Travesía</label>
+        <label for="wl_i2"><input type="checkbox" id="wl_i2" name="interes" value="Clases de vela"> Clases de vela</label>
+        <label for="wl_i3"><input type="checkbox" id="wl_i3" name="interes" value="Charter"> Charter</label>
       </fieldset>
       <label class="wl-ok"><input type="checkbox" id="wl_priv" name="acepta_privacidad" value="si" required><span>Acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
       <p class="wl-msg" id="wlMsg" role="alert"></p>
@@ -1008,7 +1008,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <input type="hidden" name="_subject" value="Nueva consulta desde hijodelmar.cl (portada)">
       <input type="hidden" name="_language" value="es">
       <input type="hidden" name="formulario" value="Consulta desde portada">
-      <div class="wl-hp" aria-hidden="true"><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <div class="wl-hp" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
       <div class="wl-row">
         <div><label class="wl-l" for="qf_name">Nombre</label><input type="text" id="qf_name" name="nombre" maxlength="80" required autocomplete="name"></div>
         <div><label class="wl-l" for="qf_email">Correo</label><input type="email" id="qf_email" name="email" maxlength="120" required autocomplete="email"></div>
