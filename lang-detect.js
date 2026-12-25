@@ -1,7 +1,7 @@
 /* lang-detect.js — Hijo del Mar · Auto-redirect by browser language */
 (function () {
   /* Don't redirect bots/crawlers — let them index the original page */
-  if (/bot|crawler|spider|crawling|googlebot|bingbot|yandexbot|baiduspider|slurp|duckduckbot|facebookexternalhit|semrushbot|ahrefsbot/i.test(navigator.userAgent)) return;
+  if (/bot|crawler|spider|crawling|google|lighthouse|bingbot|yandexbot|baiduspider|slurp|duckduckbot|facebookexternalhit|semrushbot|ahrefsbot/i.test(navigator.userAgent)) return;
 
   /* Barra fija de SeaSon (todas las páginas que cargan este script) */
   var sb = document.createElement('script');
