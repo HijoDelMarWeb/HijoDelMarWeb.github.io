@@ -53,6 +53,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.34.0/tabler-icons.min.css">
 
 <style>
+  :where(h2,h3).svc-name,:where(h2,h3).step-title,:where(h2,h3).service-card-title,:where(h2,h3).faq-h,:where(h2).faq-category{margin:0;font-weight:inherit;font-size:inherit;}
+  
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; scroll-padding-top: 100px; }
   body { font-family: 'Nunito Sans', sans-serif; background: #faf7f0; color: #33475a; overflow-x: hidden; }
@@ -223,7 +225,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "How much experience does Captain Rodrigo Troncoso have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "More than 30 years as a Captain. Starting with industrial fishing in the southern fjords and the Antarctic Sea, including the Drake Passage and Cape Horn. Then over 15 years in petroleum offshore as Captain of PSVs, AHTSs and dive support vessels in Angola, Brazil, Ghana, Venezuela, Trinidad and the Caribbean. Today he sails wellboats in Chilean Patagonia. Real-world experience, not classroom learning."
+        "text": "30 years at sea. Starting with industrial fishing in the southern fjords and the Antarctic Sea, including the Drake Passage and Cape Horn. Then over 15 years in petroleum offshore as Captain of PSVs, AHTSs and dive support vessels in Angola, Brazil, Ghana, Venezuela, Trinidad and the Caribbean. Today he sails wellboats in Chilean Patagonia. Real-world experience, not classroom learning."
       }
     },
     {
@@ -273,6 +275,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@type": "Answer",
         "text": "A broker earns a commission when you close a purchase — their incentive is to get you to buy something, not necessarily the best thing for you. A dealer wants to sell you the boat they represent. I have no boat to sell you and no commission to collect from the sale: my only job is to give you the most honest professional assessment I can of the vessel or situation you're evaluating. I'm not a marine insurance surveyor or an official appraiser — I'm a Captain with 30 years at sea telling you what I see with eyes that have actually been on the water."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is your base?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "My base is in Horcón, in the municipality of Puchuncaví, in the Valparaíso Region of Chile. Advisory sessions are held online or in person, depending on what you need."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When do voyages aboard the Hijo del Mar sailboat start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Voyages aboard the Hijo del Mar sailboat are planned for 2029, when the boat arrives in Chile. Until then I offer advisory services online and in person. If you would like to hear when the calendar opens, join the waitlist on the home page."
+      }
     }
   ]
 }
@@ -320,10 +338,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </div>
     <div class="lang-picker" id="langPicker">
-      <button class="nav-lang-btn" id="langToggle"><img loading="eager" src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="English" style="border-radius:2px;display:block;"><span>EN</span></button>
+      <button class="nav-lang-btn" id="langToggle"><img loading="eager" src="/img/flag-us.svg" width="20" height="15" alt="English" style="border-radius:2px;display:block;"><span>EN</span></button>
       <div class="lang-drop" id="langDrop">
-        <div class="lang-opt" id="ldES"><img loading="eager" src="https://flagcdn.com/16x12/cl.png" width="16" height="12" alt="Español">Español</div>
-        <div class="lang-opt lang-cur" id="ldEN"><img loading="eager" src="https://flagcdn.com/16x12/us.png" width="16" height="12" alt="English">English</div>
+        <div class="lang-opt" id="ldES"><img loading="eager" src="/img/flag-cl.svg" width="16" height="12" alt="Español">Español</div>
+        <div class="lang-opt lang-cur" id="ldEN"><img loading="eager" src="/img/flag-us.svg" width="16" height="12" alt="English">English</div>
       </div>
     </div>
   </div>
@@ -338,130 +356,146 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main class="faq-section">
 
-  <div class="page-tag faq-category">About the service</div>
+  <h2 class="page-tag faq-category">About the service</h2>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">What is a nautical advisory?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>A nautical advisory is a professional service where an experienced captain guides you on navigation, safety, equipment or boat purchases. It is not a course: it is a practical consultation focused on your specific situation, answered by someone who has actually sailed — in Antarctica, offshore, and through the channels of southern Chile.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">How does it work? Is it online or in person?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Advisories are delivered primarily online — via WhatsApp, video call or email — from anywhere in Chile. In-person sessions are also available if you are in the area. You don't need to travel or wait: get in touch, describe your situation and together we find the most efficient way to give you the information you need.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">How much does a nautical advisory cost?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>The cost depends on the complexity and length of the consultation. Message directly via WhatsApp at <strong>+56 9 2395 6367</strong> or email <strong>contacto@hijodelmar.cl</strong> to discuss your case with no commitment. There are no fixed rates because every situation is different, and the goal is to offer you a fair price for what you actually need.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">Who is this service for?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Anyone who needs professional nautical judgment: recreational and sport sailors, families planning a voyage, people looking to buy a boat, aquaculture, fishing or tourism companies, and foreigners planning to sail in Chile. If you have a serious nautical question, this service can help.</p></div>
   </div>
 
-  <div class="page-tag faq-category">Available services</div>
+  <h2 class="page-tag faq-category">Available services</h2>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">What does the navigation planning advisory include?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Together we review your planned route in detail: weather, wind, tides and currents analysis; identification of anchorages, ports and narrow passages in that area; estimated times, distances and fuel consumption; and crew safety and preparation guidance for that specific voyage — all based on real experience sailing those same waters.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">What does the on-board safety equipment advisory include?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>A review of whether your vessel has the right life-saving equipment: lifejackets, lifebuoys, tethers and liferafts; VHF, EPIRB, PLB and AIS; location and accessibility of each item. You receive a clear assessment of what you have and what you are missing for the type of navigation you plan to do — not a generic checklist, a personalised review.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">Can you help me buy a used boat?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Yes. Before you sign or pay anything, we review the listing, photos and available documentation together. I help you spot risks that are not always obvious, tell you what questions to ask the seller, and give you a realistic picture of running and maintenance costs to get the boat properly seaworthy. It is the best investment you can make before buying.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">How is this different from hiring a broker or dealer?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>A broker earns a commission when you close a purchase — their incentive is to get you to buy something, not necessarily the best thing for you. A dealer wants to sell you the boat they represent. I have no boat to sell you and no commission to collect from the sale: my only job is to give you the most honest professional assessment I can of the vessel or situation you're evaluating. I'm not a marine insurance surveyor or an official appraiser — I'm a Captain with 30 years at sea telling you what I see with eyes that have actually been on the water.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">Can I get advice for sailing the southern channels of Chile?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Absolutely. The austral channels, fjords and southern coastline are home waters. I have navigated those passages on wellboats, fishing vessels and all kinds of craft. I know the real hazards, the unpredictable weather and the narrow passages that do not appear in tourist guides — exactly the kind of advisory where real experience matters most.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">What does the marine electronics advisory include?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>It is an honest evaluation of which equipment you need for your type of sailing and budget, and in what order to prioritise it: GPS and chartplotter, depth sounder, radar, VHF, AIS, EPIRB and PLB, autopilot, wind instruments, navigation apps, backup batteries and connectivity. I don't sell equipment: I tell you what is essential and what is just an accessory. <a href="asesoria-electronica.html">Learn more →</a></p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">What does the sea survival advisory include?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>It is a practical review of your real preparedness, not a first-aid course: immersion suits, lifejackets, liferaft, lifelines and harnesses, man-overboard procedure, Mayday and Pan-Pan on VHF, EPIRB and PLB activation, flares, first-aid kit and abandon-ship protocol. It is aimed at sailors who operate where rescue can take hours. <a href="asesoria-supervivencia.html">Learn more →</a></p></div>
   </div>
 
-  <div class="page-tag faq-category">About Captain Rodrigo</div>
+  <h2 class="page-tag faq-category">About Captain Rodrigo</h2>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">How much experience does Captain Rodrigo Troncoso have?</span>
       <span class="faq-icon">+</span>
-    </button>
-    <div class="faq-answer"><p>More than 30 years as a Captain. Starting with industrial fishing in the southern fjords and the Antarctic Sea, including the Drake Passage and Cape Horn. Then over 15 years in petroleum offshore as Captain of PSVs, AHTSs and dive support vessels in Angola, Brazil, Ghana, Venezuela, Trinidad and the Caribbean. Today he sails wellboats in Chilean Patagonia. Real-world experience, not classroom learning.</p></div>
+    </button></h3>
+    <div class="faq-answer"><p>30 years at sea. Starting with industrial fishing in the southern fjords and the Antarctic Sea, including the Drake Passage and Cape Horn. Then over 15 years in petroleum offshore as Captain of PSVs, AHTSs and dive support vessels in Angola, Brazil, Ghana, Venezuela, Trinidad and the Caribbean. Today he sails wellboats in Chilean Patagonia. Real-world experience, not classroom learning.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">What is dynamic positioning (DP)?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Dynamic positioning (DP) is a computerised system that holds a vessel in an exact position without anchoring, using its own thrusters. It is essential in the offshore petroleum industry for working metres away from platforms at sea. Captain Rodrigo has over 15 years operating DP systems with current international certifications — a level of specialisation very few captains in Chile possess.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">Do you offer courses or only personalised advisories?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Personalised advisories only, not group courses. The distinction matters: an advisory focuses on your situation, your route, your vessel and your specific questions — not a fixed programme for groups. If you are looking for courses to obtain a navigation licence, there are DIRECTEMAR-accredited providers for that. What is offered here is something different: the judgment of an experienced professional applied to your specific case.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">Can I book an advisory if I do not speak Spanish?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Yes. Advisories are fully available in English. Extensive international offshore experience means working regularly with English-speaking crews in Africa, the Caribbean and Brazil. If you plan to sail in Chile and need real professional guidance, contact via WhatsApp at +56 9 2395 6367 — in English is perfectly fine.</p></div>
+  </div>
+
+<div class="faq-item">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
+      <span class="faq-q-text">Where is your base?</span>
+      <span class="faq-icon">+</span>
+    </button></h3>
+    <div class="faq-answer"><p>My base is in Horcón, in the municipality of Puchuncaví, in the Valparaíso Region of Chile. Advisory sessions are held online or in person, depending on what you need.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
+      <span class="faq-q-text">When do voyages aboard the Hijo del Mar sailboat start?</span>
+      <span class="faq-icon">+</span>
+    </button></h3>
+    <div class="faq-answer"><p>Voyages aboard the Hijo del Mar sailboat are planned for 2029, when the boat arrives in Chile. Until then I offer advisory services online and in person. If you would like to hear when the calendar opens, join the waitlist on the home page.</p></div>
   </div>
 
   <div class="info-box" data-faq-links>
@@ -476,7 +510,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </main>
 
-<footer>Hijo del Mar · Rodrigo Troncoso Peirano · Chile · 2026–2027 · <span data-footer-nav><a href="guias.html" style="color:#4a6278;">Guides</a> · <a href="how-it-works.html" style="color:#4a6278;">How it works</a> · <a href="pricing.html" style="color:#4a6278;">Pricing</a> ·</span> <a href="cookie-policy.html" style="color:#4a6278;">Cookie policy</a> · <a class="hdm-priv" href="privacy.html" style="color:#4a6278;">Privacy policy</a><div class="hdm-foot">Based in Horcón, Puchuncaví, Valparaíso Region, Chile.<br>Follow: <a href="https://www.instagram.com/caphijodelmar/" target="_blank" rel="noopener me">Instagram</a> · <a href="https://www.tiktok.com/@caphijodelmar" target="_blank" rel="noopener me">TikTok</a> · <a href="https://www.youtube.com/@caphijodelmar" target="_blank" rel="noopener me">YouTube</a></div>
+<footer>Hijo del Mar · Rodrigo Troncoso Peirano · Chile · 2026–2027 · <span data-footer-nav><a href="guias.html" style="color:#4a6278;">Guides</a> · <a href="how-it-works.html" style="color:#4a6278;">How it works</a> · <a href="pricing.html" style="color:#4a6278;">Pricing</a> ·</span> <a href="cookie-policy.html" style="color:#4a6278;">Cookie policy</a> · <a class="hdm-priv" href="privacy.html" style="color:#4a6278;">Privacy policy</a><div class="hdm-foot">Based in Horcón, Puchuncaví, Valparaíso Region, Chile · <a href="mailto:contacto@hijodelmar.cl">contacto@hijodelmar.cl</a><br>Follow: <a href="https://www.instagram.com/caphijodelmar/" target="_blank" rel="noopener me">Instagram</a> · <a href="https://www.tiktok.com/@caphijodelmar" target="_blank" rel="noopener me">TikTok</a> · <a href="https://www.youtube.com/@caphijodelmar" target="_blank" rel="noopener me">YouTube</a></div>
 </footer>
 
 <a class="wa-fab" href="https://wa.me/56923956367?text=Hello,%20I%20would%20like%20to%20ask%20about%20a%20nautical%20advisory." target="_blank" rel="noopener" aria-label="WhatsApp">

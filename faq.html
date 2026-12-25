@@ -53,6 +53,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.34.0/tabler-icons.min.css">
 
 <style>
+  :where(h2,h3).svc-name,:where(h2,h3).step-title,:where(h2,h3).service-card-title,:where(h2,h3).faq-h,:where(h2).faq-category{margin:0;font-weight:inherit;font-size:inherit;}
+  
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; scroll-padding-top: 100px; }
   body { font-family: 'Nunito Sans', sans-serif; background: #faf7f0; color: #33475a; overflow-x: hidden; }
@@ -223,7 +225,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "¿Cuánta experiencia tiene el Capitán Rodrigo Troncoso?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Más de 30 años como Capitán. Empecé en la pesca industrial en los fiordos del sur y el Mar Antártico, navegando el Mar de Drake y el Cabo de Hornos. Luego trabajé más de 15 años en offshore petrolero como Capitán de PSV, AHTS y buques de buceo en Angola, Brasil, Ghana, Venezuela, Trinidad y el Caribe. Hoy navego wellboats en la Patagonia. No es experiencia de aula: es experiencia real en las condiciones más exigentes del mundo."
+        "text": "30 años en el mar. Empecé en la pesca industrial en los fiordos del sur y el Mar Antártico, navegando el Mar de Drake y el Cabo de Hornos. Luego trabajé más de 15 años en offshore petrolero como Capitán de PSV, AHTS y buques de buceo en Angola, Brasil, Ghana, Venezuela, Trinidad y el Caribe. Hoy navego wellboats en la Patagonia. No es experiencia de aula: es experiencia real en las condiciones más exigentes del mundo."
       }
     },
     {
@@ -273,6 +275,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@type": "Answer",
         "text": "Un broker gana una comisión cuando cierras la compra — su interés es que compres algo, no necesariamente lo mejor para ti. Un dealer quiere venderte el barco que él representa. Yo no tengo ningún barco que venderte ni comisión que cobrar por la venta: mi única función es darte el criterio profesional más honesto posible sobre la embarcación o situación que estás evaluando. Tampoco soy perito de seguros ni tasador oficial: soy un Capitán con 30 años de experiencia que te dice lo que ve con ojos reales de alguien que ha estado en el mar."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde está la base?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mi base está en Horcón, comuna de Puchuncaví, en la Región de Valparaíso, Chile. Las asesorías se hacen online o en persona, según lo que necesites."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuándo empiezan los viajes en el velero Hijo del Mar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los viajes en el velero Hijo del Mar están proyectados para 2029, cuando el velero llegue a Chile. Hasta entonces atiendo asesorías online y en persona. Si quieres que te avise cuando abra el calendario, súmate a la lista de espera en la portada."
+      }
     }
   ]
 }
@@ -319,7 +337,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/checklist-compra-velero.pdf" class="nav-dropdown-item" download><i class="ti ti-file-download"></i>Checklist para inspeccionar un velero</a>
       </div>
     </div>
-    <div class="lang-picker" id="langPicker"><button class="nav-lang-btn" id="langToggle"><img loading="eager" src="https://flagcdn.com/20x15/cl.png" width="20" height="15" alt="Español" style="border-radius:2px;display:block;"><span id="langText">ES</span></button><div class="lang-drop" id="langDrop"><div class="lang-opt" id="ldEN"><img loading="eager" src="https://flagcdn.com/16x12/us.png" width="16" height="12" alt="English">English</div><div class="lang-opt lang-cur" id="ldES"><img loading="eager" src="https://flagcdn.com/16x12/cl.png" width="16" height="12" alt="Español">Español</div></div></div>
+    <div class="lang-picker" id="langPicker"><button class="nav-lang-btn" id="langToggle"><img loading="eager" src="/img/flag-cl.svg" width="20" height="15" alt="Español" style="border-radius:2px;display:block;"><span id="langText">ES</span></button><div class="lang-drop" id="langDrop"><div class="lang-opt" id="ldEN"><img loading="eager" src="/img/flag-us.svg" width="16" height="12" alt="English">English</div><div class="lang-opt lang-cur" id="ldES"><img loading="eager" src="/img/flag-cl.svg" width="16" height="12" alt="Español">Español</div></div></div>
   </div>
   <button class="nav-burger" id="navBurger" aria-label="Menú"><span></span><span></span><span></span></button>
 </nav>
@@ -332,130 +350,146 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main class="faq-section">
 
-  <div class="page-tag faq-category">Sobre el servicio</div>
+  <h2 class="page-tag faq-category">Sobre el servicio</h2>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Qué es una asesoría náutica?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Una asesoría náutica es un servicio profesional en el que un capitán con experiencia real te orienta sobre navegación, seguridad, equipamiento o compra de embarcaciones. No es un curso: es una consulta práctica enfocada en tu situación específica, respondida por alguien que ha navegado de verdad — en el Antártico, en alta mar y en los canales del sur de Chile.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Cómo funciona? ¿Es online o presencial?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Las asesorías se entregan principalmente online — por WhatsApp, videollamada o email — desde cualquier lugar de Chile. También puedo atenderte de forma presencial si estás en la zona. No necesitas viajar ni esperar: me contactas, describimos tu situación y buscamos la forma más eficiente de entregarte la información que necesitas.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Cuánto cuesta una asesoría náutica?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>El valor depende de la complejidad y duración de la consulta. Escríbeme directamente por WhatsApp al <strong>+56 9 2395 6367</strong> o a <strong>contacto@hijodelmar.cl</strong> y conversamos tu caso sin compromiso. No hay tarifas fijas porque cada situación es distinta y prefiero darte un valor justo para lo que realmente necesitas.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿A quién va dirigido este servicio?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>A cualquier persona que necesite criterio náutico profesional: navegantes deportivos y recreativos, familias que planean una travesía, personas que quieren comprar una embarcación, empresas del rubro acuícola, pesquero o turístico, y también extranjeros que planean navegar por Chile. Si tienes una duda náutica seria, puedo ayudarte.</p></div>
   </div>
 
-  <div class="page-tag faq-category">Los servicios disponibles</div>
+  <h2 class="page-tag faq-category">Los servicios disponibles</h2>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Qué incluye la asesoría de planificación de navegación?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Revisamos tu ruta planeada en detalle: analizo clima, viento, mareas y corrientes; identifico fondeos, puertos y pasos angostos de esa zona; calculo tiempos, distancias y consumos estimados; y te oriento sobre seguridad y preparación de tripulación para esa travesía específica. Todo basado en experiencia real navegando esas mismas aguas.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Qué incluye la asesoría de equipos de seguridad a bordo?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Reviso si tu embarcación tiene los equipos necesarios para proteger la vida: chalecos, aros, líneas y balsas; VHF, EPIRB, PLB y AIS; ubicación y disponibilidad de cada elemento. Te entrego una evaluación clara de lo que tienes y lo que te falta según el tipo de navegación que planeas hacer. No es una lista genérica: es una revisión personalizada.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Me ayudas a comprar una embarcación usada?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Sí. Antes de que firmes o pagues nada, revisamos juntos el aviso, las fotos y la documentación disponible. Te ayudo a detectar riesgos que no siempre son obvios, te digo qué preguntas hacerle al vendedor, y te oriento sobre los costos reales de uso, mantenimiento y lo que faltaría para dejarla navegable. Es la mejor inversión antes de comprar.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿En qué se diferencia esto de contratar un broker o dealer?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Un broker gana una comisión cuando cierras la compra — su interés es que compres algo, no necesariamente lo mejor para ti. Un dealer quiere venderte el barco que él representa. Yo no tengo ningún barco que venderte ni comisión que cobrar por la venta: mi única función es darte el criterio profesional más honesto posible sobre la embarcación o situación que estás evaluando. Tampoco soy perito de seguros ni tasador oficial: soy un Capitán con 30 años de experiencia que te dice lo que ve con ojos reales de alguien que ha estado en el mar.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Puedo recibir asesoría para navegar los canales del sur de Chile?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Absolutamente. Los canales australes, fiordos y costas del sur son mi territorio. He navegado esas aguas con wellboats, barcos pesqueros y embarcaciones de todo tipo. Conozco los riesgos reales, las condiciones climáticas cambiantes y los pasos angostos que no aparecen en las guías turísticas. Es exactamente el tipo de asesoría en la que más puedo agregar valor.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Qué incluye la asesoría de ayudas electrónicas?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Es una evaluación honesta de qué equipos necesitas para tu tipo de navegación y tu presupuesto, y en qué orden priorizarlos: GPS y plotter, ecosonda, radar, VHF, AIS, EPIRB y PLB, piloto automático, instrumentos de viento, aplicaciones náuticas, baterías de respaldo y conectividad. No vendo equipos: te digo qué es indispensable y qué es solo accesorio. <a href="asesoria-electronica.html">Ver más →</a></p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Qué incluye la asesoría de supervivencia en el mar?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Es una revisión práctica de tu preparación real, no un curso de primeros auxilios: trajes de inmersión, chalecos, balsa salvavidas, líneas de vida y arneses, procedimiento de hombre al agua, Mayday y Pan-Pan por VHF, activación de EPIRB y PLB, señales pirotécnicas, botiquín y protocolo de abandono de barco. Está pensada para navegantes que operan en zonas donde el rescate puede tardar horas. <a href="asesoria-supervivencia.html">Ver más →</a></p></div>
   </div>
 
-  <div class="page-tag faq-category">Sobre el Capitán Rodrigo</div>
+  <h2 class="page-tag faq-category">Sobre el Capitán Rodrigo</h2>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Cuánta experiencia tiene el Capitán Rodrigo Troncoso?</span>
       <span class="faq-icon">+</span>
-    </button>
-    <div class="faq-answer"><p>Más de 30 años como Capitán. Empecé en la pesca industrial en los fiordos del sur y el Mar Antártico, navegando el Mar de Drake y el Cabo de Hornos. Luego trabajé más de 15 años en offshore petrolero como Capitán de PSV, AHTS y buques de buceo en Angola, Brasil, Ghana, Venezuela, Trinidad y el Caribe. Hoy navego wellboats en la Patagonia. No es experiencia de aula: es experiencia real en las condiciones más exigentes del mundo.</p></div>
+    </button></h3>
+    <div class="faq-answer"><p>30 años en el mar. Empecé en la pesca industrial en los fiordos del sur y el Mar Antártico, navegando el Mar de Drake y el Cabo de Hornos. Luego trabajé más de 15 años en offshore petrolero como Capitán de PSV, AHTS y buques de buceo en Angola, Brasil, Ghana, Venezuela, Trinidad y el Caribe. Hoy navego wellboats en la Patagonia. No es experiencia de aula: es experiencia real en las condiciones más exigentes del mundo.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Qué es el posicionamiento dinámico (DP)?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>El posicionamiento dinámico (DP) es un sistema computarizado que mantiene un barco exactamente en posición sin ancla, usando sus propios propulsores. Es indispensable en la industria petrolera offshore para trabajar a pocos metros de plataformas en altamar. Tengo más de 15 años operando sistemas DP con certificaciones internacionales vigentes — un nivel de especialización que muy pocos capitanes en Chile poseen.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Ofrecen cursos o solo asesorías personalizadas?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Solo asesorías personalizadas, no cursos grupales. La diferencia importa: una asesoría se centra en tu situación, tu ruta, tu embarcación y tus dudas concretas — no en un programa fijo para grupos. Si buscas cursos para obtener tu licencia de navegación, existen entidades acreditadas por DIRECTEMAR para eso. Lo que yo ofrezco es algo distinto: el criterio de un profesional experimentado aplicado a tu caso específico.</p></div>
   </div>
 
   <div class="faq-item">
-    <button class="faq-question" aria-expanded="false">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
       <span class="faq-q-text">¿Puedo contratar una asesoría si soy extranjero o no hablo español?</span>
       <span class="faq-icon">+</span>
-    </button>
+    </button></h3>
     <div class="faq-answer"><p>Sí. Ofrezco asesorías en inglés. Mi experiencia offshore internacional me ha hecho trabajar regularmente con equipos angloparlantes en África, el Caribe y Brasil. Si planeas navegar por Chile y necesitas orientación profesional real, puedo atenderte en inglés sin ningún problema. El sitio también está disponible en inglés en <a href="en/faq.html" style="color:#856527;">en/faq.html</a>.</p></div>
+  </div>
+
+<div class="faq-item">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
+      <span class="faq-q-text">¿Dónde está la base?</span>
+      <span class="faq-icon">+</span>
+    </button></h3>
+    <div class="faq-answer"><p>Mi base está en Horcón, comuna de Puchuncaví, en la Región de Valparaíso, Chile. Las asesorías se hacen online o en persona, según lo que necesites.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <h3 class="faq-h"><button class="faq-question" aria-expanded="false">
+      <span class="faq-q-text">¿Cuándo empiezan los viajes en el velero Hijo del Mar?</span>
+      <span class="faq-icon">+</span>
+    </button></h3>
+    <div class="faq-answer"><p>Los viajes en el velero Hijo del Mar están proyectados para 2029, cuando el velero llegue a Chile. Hasta entonces atiendo asesorías online y en persona. Si quieres que te avise cuando abra el calendario, súmate a la lista de espera en la portada.</p></div>
   </div>
 
   <div class="info-box" data-faq-links>
@@ -470,7 +504,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </main>
 
-<footer>Hijo del Mar · Rodrigo Troncoso Peirano · Chile · 2026–2027 · <span data-footer-nav><a href="guias.html" style="color:#4a6278;">Guías</a> · <a href="como-funciona.html" style="color:#4a6278;">Cómo funciona</a> · <a href="precios.html" style="color:#4a6278;">Precios</a> ·</span> <a href="politica-cookies.html" style="color:#4a6278;">Política de cookies</a> · <a class="hdm-priv" href="privacidad.html" style="color:#4a6278;">Política de privacidad</a><div class="hdm-foot">Base en Horcón, Puchuncaví, Región de Valparaíso, Chile.<br>Sígueme: <a href="https://www.instagram.com/caphijodelmar/" target="_blank" rel="noopener me">Instagram</a> · <a href="https://www.tiktok.com/@caphijodelmar" target="_blank" rel="noopener me">TikTok</a> · <a href="https://www.youtube.com/@caphijodelmar" target="_blank" rel="noopener me">YouTube</a></div>
+<footer>Hijo del Mar · Rodrigo Troncoso Peirano · Chile · 2026–2027 · <span data-footer-nav><a href="guias.html" style="color:#4a6278;">Guías</a> · <a href="como-funciona.html" style="color:#4a6278;">Cómo funciona</a> · <a href="precios.html" style="color:#4a6278;">Precios</a> ·</span> <a href="politica-cookies.html" style="color:#4a6278;">Política de cookies</a> · <a class="hdm-priv" href="privacidad.html" style="color:#4a6278;">Política de privacidad</a><div class="hdm-foot">Base en Horcón, Puchuncaví, Región de Valparaíso, Chile · <a href="mailto:contacto@hijodelmar.cl">contacto@hijodelmar.cl</a><br>Sígueme: <a href="https://www.instagram.com/caphijodelmar/" target="_blank" rel="noopener me">Instagram</a> · <a href="https://www.tiktok.com/@caphijodelmar" target="_blank" rel="noopener me">TikTok</a> · <a href="https://www.youtube.com/@caphijodelmar" target="_blank" rel="noopener me">YouTube</a></div>
 </footer>
 
 <a class="wa-fab" href="https://wa.me/56923956367?text=Hola,%20quiero%20consultar%20sobre%20una%20asesoría%20náutica." target="_blank" rel="noopener" aria-label="WhatsApp">

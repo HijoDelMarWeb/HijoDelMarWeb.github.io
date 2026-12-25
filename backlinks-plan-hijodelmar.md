@@ -39,7 +39,7 @@
 **Cómo hacerlo:** Crear cuenta → buscar thread activo sobre "Chile cruising" → responder con valor genuino.  
 **Post en inglés (adaptar al contexto del thread):**
 
-> I'm a Chilean captain who's been sailing these waters for 20+ years. Happy to answer questions about the channels.
+> I'm a Chilean captain who's been sailing these waters for over 30 years. Happy to answer questions about the channels.
 >
 > A few things that catch foreign sailors off guard:
 > - The Zarpe system: you need to request it the day before departure and visit multiple offices (Capitanía, Aduana, DPI). Budget half a day.
@@ -60,7 +60,7 @@
 **Cómo hacerlo:** Crear cuenta → buscar hilos sobre "Chile" o "canales del sur" → aportar respuesta útil.  
 **Post en español:**
 
-> Llevo más de 20 años navegando los canales del sur de Chile y puedo aportar algo útil aquí.
+> Llevo más de 30 años navegando los canales del sur de Chile y puedo aportar algo útil aquí.
 >
 > Lo que más confunde a los navegantes extranjeros es el sistema de Zarpe: hay que tramitarlo el día anterior y pasar por Capitanía, Aduana y DPI. No es complicado si sabes el orden, pero puede tomar medio día si no estás preparado.
 >

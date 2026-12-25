@@ -14,7 +14,7 @@ Redes: Instagram, TikTok y YouTube @caphijodelmar
 - [Precios](https://www.hijodelmar.cl/precios.html)
 - [Preguntas frecuentes](https://www.hijodelmar.cl/faq.html)
 
-## Guías (27, con su versión en inglés)
+## Guías (26, con su versión en inglés)
 - [AIS: Sistema de Identificación Automática para Embarcaciones](https://www.hijodelmar.cl/guia-ais-sistema-identificacion.html): Qué es el AIS, diferencia entre clase A y B, receptor vs transpondedor y sus límites. ([EN](https://www.hijodelmar.cl/en/guia-ais-automatic-identification.html))
 - [Cómo Navegar los Canales del Sur de Chile](https://www.hijodelmar.cl/guia-canales-sur-chile.html): Rutas, fondeaderos, clima y peligros de los canales australes de Chile. ([EN](https://www.hijodelmar.cl/en/guia-canales-sur-chile.html))
 - [Carta Náutica SHOA en Chile: Qué Puedes Descargar Gratis (y Qué No)](https://www.hijodelmar.cl/guia-carta-nautica-shoa-chile.html): Qué publica el SHOA gratis (avisos, catálogos, símbolos) y qué cartas son de pago. ([EN](https://www.hijodelmar.cl/en/guia-nautical-charts-shoa-chile.html))
@@ -41,6 +41,9 @@ Redes: Instagram, TikTok y YouTube @caphijodelmar
 - [Velero vs Lancha:¿Cuál Comprar en Chile?](https://www.hijodelmar.cl/guia-velero-vs-lancha.html): Diferencias reales entre velero y lancha y cuál conviene comprar en Chile. ([EN](https://www.hijodelmar.cl/en/guia-velero-vs-lancha.html))
 - [Radio VHF Marino: Guía Completa para Navegantes](https://www.hijodelmar.cl/guia-vhf-marino.html): Cómo usar el VHF: canal 16, llamadas MAYDAY, sistema DSC y requisitos legales. ([EN](https://www.hijodelmar.cl/en/guia-vhf-marine-radio.html))
 - [Zarpe en Chile: Qué Exige la Norma para Embarcaciones Deportivas](https://www.hijodelmar.cl/guia-zarpe-chile.html): Qué exigen el Reglamento y la Circular A-41/013 para el zarpe y cómo funciona el zarpe en línea. ([EN](https://www.hijodelmar.cl/en/guia-zarpe-sailing-chile.html))
+
+## Herramientas
+- [Test: ¿Qué licencia náutica necesito?](https://www.hijodelmar.cl/test-licencia.html): Test de 3 o 4 preguntas con la licencia deportiva que corresponde (orientativo). ([EN](https://www.hijodelmar.cl/en/license-quiz.html))
 
 ## Sobre el autor y contacto
 - [Sobre mí](https://www.hijodelmar.cl/sobre-mi.html)
